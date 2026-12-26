@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 6: Secure Payment Gateway | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+  <link rel="stylesheet" href="assets/css/flow.css" />
+</head>
+<body class="kz-flow-page">
+  <div id="flowHeaderMount"></div>
+  <main class="kz-flow-main" id="flowMain">
+    <div class="kz-pg-shell">
+      <div class="kz-pg-card">
+        <div class="kz-pg-header">
+          <div class="kz-pg-merchant">
+            <img src="assets/img/kredza-logo.png" alt="Kredza" class="kz-pg-logo" />
+            <div>
+              <strong>Kredza Checkout</strong>
+              <span id="pgOrderMeta">Order #ORD-000000</span>
+            </div>
+          </div>
+          <div class="kz-pg-amount">
+            <span>Payable</span>
+            <strong id="pgAmount">₹999.00</strong>
+          </div>
+        </div>
+
+        <div class="kz-pg-body">
+          <div class="kz-pg-methods" role="tablist">
+            <button type="button" class="kz-pg-tab active" data-method="upi">UPI / QR</button>
+            <button type="button" class="kz-pg-tab" data-method="card">Card</button>
+            <button type="button" class="kz-pg-tab" data-method="netbank">Net Banking</button>
+            <button type="button" class="kz-pg-tab" data-method="wallet">Wallets</button>
+          </div>
+
+          <div id="pgPane"></div>
+
+          <div class="kz-pg-demo-bar">
+            <span class="kz-pill kz-pill-indigo">Demo Gateway Mode</span>
+            <p>Test both payment outcomes requested in your flow:</p>
+            <div class="kz-pg-actions">
+              <button type="button" class="kz-btn kz-btn-dark kz-btn-lg" id="pgSuccessBtn">Pay ₹999 Now (Success)</button>
+              <button type="button" class="kz-btn kz-btn-danger-outline" id="pgFailBtn">Simulate Payment Failed</button>
+            </div>
+          </div>
+
+          <div class="kz-pg-footer-meta">
+            <span>256-bit TLS Encrypted</span>
+            <a href="pricing.html" class="kz-link-btn">← Back to Pricing</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="flowFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/flow-pages.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => window.KredzaPages.initPaymentGatewayPage());</script>
+</body>
+</html>

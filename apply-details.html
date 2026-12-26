@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 1: Basic Details | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+  <link rel="stylesheet" href="assets/css/flow.css" />
+</head>
+<body class="kz-flow-page">
+  <div id="flowHeaderMount"></div>
+  <main class="kz-flow-main" id="flowMain">
+    <div class="kz-flow-split">
+      <div id="flowTrustRail"></div>
+      <section class="kz-stage-card">
+        <div class="kz-stage-head">
+          <a href="personal-loan.html" id="flowBackLink" class="kz-back-link">← Back</a>
+          <h1 id="s2Title">Basic Loan Details</h1>
+          <p>Confirm your name, mobile number, and required loan amount. Takes less than 60 seconds.</p>
+        </div>
+
+        <form id="stepDetailsForm" class="kz-form-grid" novalidate>
+          <div class="kz-field kz-col-2">
+            <label for="s2Name">Full Name (as per PAN) *</label>
+            <input type="text" id="s2Name" class="kz-input" placeholder="e.g. Rohan Patel" required />
+          </div>
+
+          <div class="kz-field">
+            <label for="s2Mobile">Mobile Number *</label>
+            <div class="kz-input-prefix is-prefilled">
+              <span>+91</span>
+              <input type="tel" id="s2Mobile" maxlength="10" inputmode="numeric" placeholder="10-digit mobile" required />
+            </div>
+          </div>
+
+          <div class="kz-field">
+            <label for="s2Amount">Required Loan Amount (₹) *</label>
+            <div class="kz-input-prefix">
+              <span>₹</span>
+              <input type="number" id="s2Amount" step="10000" required />
+            </div>
+          </div>
+
+          <div class="kz-field kz-col-2">
+            <div class="kz-range-head">
+              <span>Adjust loan amount</span>
+              <strong id="s2AmountBadge">₹5,00,000</strong>
+            </div>
+            <input type="range" id="s2Range" class="kz-range" step="10000" />
+            <div class="kz-range-marks"><span id="s2MinMark">₹50K</span><span id="s2MaxMark">₹50L</span></div>
+          </div>
+
+          <label class="kz-consent-row kz-col-2">
+            <input type="checkbox" id="s2Consent" checked />
+            <span>I agree to Kredza's Terms &amp; Privacy Policy and authorize Kredza to check eligible loan offers via WhatsApp, SMS, or call.</span>
+          </label>
+
+          <div class="kz-col-2" style="margin-top:8px">
+            <button type="submit" class="kz-btn kz-btn-dark kz-btn-lg kz-btn-block">Continue to OTP Verification →</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <div id="flowFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/flow-pages.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => window.KredzaPages.initStepDetails());</script>
+</body>
+</html>

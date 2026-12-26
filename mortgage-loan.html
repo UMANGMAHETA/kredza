@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mortgage Loan (LAP) — Rates, Eligibility &amp; Fees | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+</head>
+<body data-page="mortgage">
+  <div id="kzHeaderMount"></div>
+
+  <main>
+    <section class="kz-detail-hero">
+      <div class="kz-container kz-detail-hero-grid">
+        <div>
+          <nav class="kz-breadcrumb"><a href="index.html">Home</a><span>/</span><strong>Mortgage Loan (LAP)</strong></nav>
+          <span class="kz-pill kz-pill-indigo">Mortgage Loan &bull; Loan Against Property</span>
+          <h1>Unlock up to <span class="kz-txt-indigo">75% value</span> of your property</h1>
+          <p class="kz-detail-lead">Raise high-ticket funding for business expansion, education, medical needs, or debt consolidation by pledging residential, commercial, or industrial property.</p>
+          <div class="kz-hero-chips">
+            <span class="kz-hero-chip">₹10L to ₹10 Cr+</span>
+            <span class="kz-hero-chip">Starting @ 9.25% p.a.*</span>
+            <span class="kz-hero-chip">Tenure up to 15 Years</span>
+          </div>
+          <div class="kz-detail-visual is-studio-fit"><img src="assets/img/mortgage-loan.jpg" alt="Mortgage Loan" /></div>
+        </div>
+
+        <div class="kz-lead-card">
+          <span class="kz-pill kz-pill-lime" style="margin-bottom:10px">Quick Lead Form</span>
+          <h3>Check Mortgage Eligibility</h3>
+          <p class="kz-card-sub">Share your property type and get tailored LAP offers from top lenders.</p>
+          <form id="kzLeadForm" class="kz-form-grid" novalidate>
+            <div class="kz-field kz-col-2"><label>Full Name *</label><input type="text" name="name" class="kz-input" placeholder="e.g. Neha Trivedi" required /></div>
+            <div class="kz-field"><label>Mobile Number *</label><div class="kz-input-prefix"><span>+91</span><input type="tel" name="mobile" maxlength="10" placeholder="10-digit mobile" required /></div></div>
+            <div class="kz-field"><label>Loan Amount (₹) *</label><div class="kz-input-prefix"><span>₹</span><input type="number" name="amount" value="3500000" min="500000" step="100000" required /></div></div>
+            <div class="kz-field kz-col-2"><label>Email ID</label><input type="email" name="email" class="kz-input" placeholder="you@example.com" /></div>
+            <div class="kz-field"><label>Pincode</label><input type="tel" name="pincode" class="kz-input" maxlength="6" placeholder="e.g. 395009" /><small class="kz-field-hint kz-pin-status">Auto-fills City &amp; State</small></div>
+            <div class="kz-field"><label>Property Type</label><select name="extra" class="kz-input"><option>Residential House / Flat</option><option>Commercial Shop / Office</option><option>Industrial / Warehouse</option><option>Lease Rental Discounting (LRD)</option></select></div>
+            <div class="kz-field"><label>City</label><input type="text" name="city" class="kz-input" placeholder="City" /></div>
+            <div class="kz-field"><label>State</label><input type="text" name="state" class="kz-input" placeholder="State" /></div>
+            <div class="kz-col-2"><button type="submit" class="kz-btn kz-btn-dark kz-btn-lg kz-btn-block">Request Mortgage Loan Callback →</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <nav class="kz-subnav">
+      <div class="kz-container kz-subnav-inner">
+        <div class="kz-subnav-links">
+          <a href="#bank-rates" class="active">Bank Rates</a>
+          <a href="#emi">EMI &amp; Schedule</a>
+          <a href="#fees">Fees &amp; Charges</a>
+          <a href="#documents">Documents</a>
+        </div>
+        <a href="#kzLeadForm" class="kz-btn kz-btn-dark kz-btn-sm">Enquire Now</a>
+      </div>
+    </nav>
+
+    <section class="kz-section" id="bank-rates">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Mortgage Loan (LAP) Interest Rates by Lender</h2></div>
+        <div id="kzDetailBankTable"></div>
+      </div>
+    </section>
+
+    <section class="kz-section" id="emi" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Mortgage / LAP EMI Calculator</h2></div>
+        <div id="kzDetailEmi"></div>
+      </div>
+    </section>
+
+    <section class="kz-section" id="fees" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Mortgage Loan Fees &amp; Charges</h2></div>
+        <table class="kz-spec-table">
+          <thead><tr><th>Charge Head</th><th>Typical Range</th></tr></thead>
+          <tbody>
+            <tr><td>Processing Fee</td><td>0.50% – 1.50% + GST</td></tr>
+            <tr><td>Valuation &amp; Legal Verification</td><td>₹4,500 – ₹10,000 actuals</td></tr>
+            <tr><td>Foreclosure / Prepayment</td><td>Nil (floating, individual) to 3% (non-individual/commercial)</td></tr>
+            <tr><td>MOD / Equitable Mortgage Stamp</td><td>As per applicable State Government stamp act</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="kz-section" id="documents" style="padding-top:0">
+      <div class="kz-container kz-two-col-lists">
+        <div class="kz-list-box"><h3>Eligibility Criteria</h3><ul class="kz-clean-list"><li>Clear marketable title on residential, commercial, or industrial property</li><li>Self-employed professionals, business owners, or salaried borrowers</li><li>Minimum 3 years income / business vintage</li><li>Property located within bank-approved limits</li></ul></div>
+        <div class="kz-list-box"><h3>Documents Required</h3><ul class="kz-clean-list"><li>KYC, PAN &amp; Address Proof of all property owners</li><li>Last 3 years ITR with audited financials / GST returns</li><li>Last 12 months bank account statements</li><li>Title deed, approved plan &amp; latest property tax receipts</li></ul></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="kzFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/urban-widgets.js"></script>
+  <script src="assets/js/lead-page.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      window.KredzaLead.initLeadForm({ type: 'lead', productName: 'Mortgage Loan' });
+      window.KredzaWidgets.initBankTable({ rootId: 'kzDetailBankTable', productType: 'mortgage', ctaHref: '#kzLeadForm', ctaLabel: 'Enquire Now' });
+      window.KredzaWidgets.initAmortizationCalc({ rootId: 'kzDetailEmi', minAmt: 500000, maxAmt: 30000000, stepAmt: 100000, defaultAmt: 3500000, minRate: 8.5, maxRate: 15, defaultRate: 9.5, maxYears: 15, defaultYears: 12, ctaHref: '#kzLeadForm', ctaLabel: 'Get LAP Offers' });
+    });
+  </script>
+</body>
+</html>

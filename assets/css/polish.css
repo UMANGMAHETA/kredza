@@ -1,0 +1,635 @@
+/* ============================================================
+   KREDZA - Master Visual QA Alignment & Photo Framing Sheet
+   Loaded last across all pages to guarantee pixel-exact balance
+   ============================================================ */
+
+/* Global orphan prevention & smooth anchor offset under sticky sub-nav */
+.kz-section-head h2,
+.kz-section-head p,
+.kz-detail-hero h1 { text-wrap: balance; }
+section[id], div[id] { scroll-margin-top: 86px; }
+
+/* 1. Header Nav Uniform Height & Alignment */
+.kz-nav-link {
+  height: 38px !important;
+  padding: 0 15px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  line-height: 1 !important;
+}
+.kz-header-inner { gap: 20px; }
+.kz-nav { gap: 4px; }
+
+/* 2. Hero Intro & Quick-Start Form Vertical Alignment */
+.kz-hero-intro {
+  align-items: center !important;
+  grid-template-columns: 1.05fr 0.95fr !important;
+  gap: 36px !important;
+}
+.kz-qs-meta {
+  justify-content: space-between !important;
+  gap: 8px !important;
+}
+
+/* 3. BENTO GRID — ZERO OVERLAP, RAZOR-SHARP STUDIO PHOTOS */
+.kz-bento {
+  display: grid;
+  grid-template-columns: 1.02fr 1.98fr !important;
+  gap: 14px !important;
+  align-items: stretch;
+}
+.kz-bento-right {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px !important;
+}
+.kz-bento-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px !important;
+}
+.kz-bento-row-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px !important;
+}
+
+/* Kill legacy fade masks / multiply washout / sheen clipping */
+.kz-bento-card::after { display: none !important; }
+.kz-bento-photo {
+  mix-blend-mode: normal !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  filter: none !important;
+  position: static !important;
+  pointer-events: auto;
+}
+
+/* Personal Loan Tall Left Card — matches exact photo studio grey #E8EAEE */
+.kz-bento-card.is-tall {
+  padding: 28px 28px 0 !important;
+  background: #E8EAEE !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  min-height: 492px !important;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+.kz-bento-card.is-tall .kz-bento-copy {
+  position: relative;
+  z-index: 3;
+  max-width: 100% !important;
+}
+.kz-bento-card.is-tall .kz-pl-stage {
+  position: relative;
+  margin: 8px -28px 0;
+  height: 315px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+.kz-bento-card.is-tall .kz-bento-photo.is-hero-person {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: right 26% !important;
+}
+.kz-bento-card.is-tall .kz-bento-bottom {
+  position: absolute !important;
+  left: 28px;
+  bottom: 24px;
+  padding: 0 !important;
+  margin: 0 !important;
+  z-index: 4;
+}
+
+/* Business Loan & Credit Cards — Split 2-Column Inside Card (Zero Text Collision!) */
+.kz-bento-row-2 .kz-bento-card {
+  display: grid !important;
+  grid-template-columns: 1.05fr 0.95fr !important;
+  padding: 0 !important;
+  min-height: 238px !important;
+  background: #FFFFFF !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+.kz-bento-row-2 .kz-bento-copy-col {
+  padding: 22px 16px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+}
+.kz-bento-row-2 .kz-bento-copy { max-width: 100% !important; }
+.kz-bento-row-2 .kz-bento-bottom { padding-top: 14px !important; margin-top: auto !important; }
+.kz-bento-row-2 .kz-bento-img-col {
+  overflow: hidden;
+  background: #ECEEF2;
+  height: 100%;
+  min-height: 238px;
+}
+.kz-bento-row-2 .kz-bento-img-col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kz-bento-row-2 .kz-bento-card:hover .kz-bento-img-col img { transform: scale(1.04); }
+.kz-img-biz { object-position: 78% 18% !important; }
+.kz-img-cc  { object-position: center center !important; }
+
+/* 4 Compact Cards (Home, Mortgage, Machinery, Balance Transfer) — Crisp Framed 4:3 Photos */
+.kz-bento-row-4 .kz-bento-card.is-compact {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  padding: 0 !important;
+  min-height: 238px !important;
+  background: #FFFFFF !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+.kz-compact-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px 14px 10px 16px;
+}
+.kz-compact-head h3 {
+  margin: 0 0 3px !important;
+  font-size: 15.5px !important;
+  line-height: 1.2 !important;
+}
+.kz-compact-head p {
+  margin: 0 !important;
+  font-size: 12px !important;
+  color: #5F6572 !important;
+}
+.kz-compact-head .kz-arrow-circle {
+  width: 28px !important;
+  height: 28px !important;
+  flex-shrink: 0;
+}
+.kz-compact-img-box {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 146px;
+  background: #F3F4F6;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  margin-top: auto;
+}
+.kz-compact-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kz-bento-card.is-compact:hover .kz-compact-img-box img { transform: scale(1.04); }
+
+/* 4. Partner Banner — Clean 2-Column Split (Zero Mullion Bleed!) */
+.kz-partner-banner {
+  display: grid !important;
+  grid-template-columns: 1.15fr 0.85fr !important;
+  padding: 0 !important;
+  min-height: 210px !important;
+  align-items: stretch !important;
+  background: #FFFFFF !important;
+}
+.kz-partner-banner-copy {
+  padding: 32px 36px !important;
+  max-width: 100% !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.kz-partner-banner-img {
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 210px;
+  object-fit: cover !important;
+  object-position: 75% 18% !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+/* 5. Marquee Edge Contrast & KPI Tightening */
+.kz-marquee-viewport {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%) !important;
+  mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%) !important;
+}
+.kz-trust-band { padding: 52px 0 !important; }
+.kz-stats-row-4 .kz-stat-cell:not(:last-child) { border-right-color: rgba(0, 0, 0, 0.1) !important; }
+
+/* 6. Interactive Journey Showcase — Uploaded phone-frame.png + Clickable Steps */
+.kz-journey-box { padding: 48px 46px !important; }
+.kz-journey-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 52px;
+  align-items: center;
+  max-width: 1020px;
+  margin: 0 auto;
+}
+.kz-phone-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.kz-phone-uploaded {
+  position: relative;
+  width: 262px;
+  aspect-ratio: 507 / 1024;
+  margin: 0 auto;
+  filter: drop-shadow(0 28px 46px rgba(15, 23, 42, 0.16));
+}
+.kz-phone-frame-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+  z-index: 1;
+}
+.kz-phone-uploaded-screen {
+  position: absolute;
+  top: 1.46%;
+  bottom: 1.46%;
+  left: 5.33%;
+  right: 5.13%;
+  z-index: 2;
+  border-radius: 33px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 0%, #3E39BD 0%, #15172E 52%, #0C0E16 100%);
+  color: #fff;
+  padding: 14px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Inside-Phone Dynamic App Screen */
+.kz-ph-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.78);
+  padding: 0 2px;
+}
+.kz-ph-notch {
+  width: 56px;
+  height: 13px;
+  border-radius: 999px;
+  background: #090A0F;
+}
+.kz-ph-progress {
+  margin-top: 12px;
+  display: grid;
+  gap: 5px;
+}
+.kz-ph-progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #DCFF55;
+  text-transform: uppercase;
+}
+.kz-ph-bar {
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+.kz-ph-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #DCFF55, #4ADE80);
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kz-ph-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 0;
+  animation: kzPhSwap 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes kzPhSwap {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.kz-ph-title { font-size: 16px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; color: #fff; margin: 0; }
+.kz-ph-sub { font-size: 10.5px; color: rgba(255, 255, 255, 0.68); margin: -4px 0 2px; line-height: 1.35; }
+.kz-ph-field {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 11px;
+  padding: 8px 10px;
+}
+.kz-ph-field span { display: block; font-size: 9px; color: rgba(255, 255, 255, 0.6); text-transform: uppercase; letter-spacing: 0.04em; }
+.kz-ph-field strong { display: block; font-size: 12px; color: #fff; font-weight: 600; margin-top: 2px; }
+.kz-ph-field.is-highlight { border-color: rgba(220, 255, 85, 0.45); background: rgba(220, 255, 85, 0.08); }
+.kz-ph-field.is-highlight strong { color: #DCFF55; }
+.kz-ph-otp-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 6px 0;
+}
+.kz-ph-otp-cell {
+  height: 44px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(220, 255, 85, 0.45);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+}
+.kz-ph-chip-ok {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(74, 222, 128, 0.16);
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  color: #86EFAC;
+  font-size: 10px;
+  font-weight: 700;
+}
+.kz-ph-offer {
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  padding: 12px;
+}
+.kz-ph-offer-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.kz-ph-offer-bank { font-size: 12.5px; font-weight: 700; color: #fff; }
+.kz-ph-offer-tag { font-size: 9px; font-weight: 700; padding: 3px 7px; border-radius: 999px; background: #DCFF55; color: #0E1019; }
+.kz-ph-offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+.kz-ph-offer-grid span { font-size: 9px; color: rgba(255, 255, 255, 0.62); display: block; }
+.kz-ph-offer-grid strong { font-size: 12px; color: #fff; }
+.kz-ph-cta {
+  background: #DCFF55;
+  color: #0D1117;
+  border-radius: 999px;
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+.kz-ph-cta.is-wa {
+  background: #22C55E;
+  color: #fff;
+}
+.kz-ph-foot {
+  text-align: center;
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 6px;
+}
+
+/* Dots below phone */
+.kz-phone-dots { display: flex; gap: 8px; align-items: center; }
+.kz-phone-dots button {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  background: #D1D5DB;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.24s ease;
+}
+.kz-phone-dots button.active { width: 24px; background: #4B45FF; }
+
+/* Right Vertical Interactive Step Cards */
+.kz-jsteps-col {
+  display: grid;
+  gap: 12px;
+}
+.kz-jstep-card {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  background: #F7F7FA;
+  border: 1.5px solid rgba(15, 23, 42, 0.05);
+  border-radius: 18px;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kz-jstep-card:hover {
+  background: #FFFFFF;
+  border-color: rgba(75, 69, 255, 0.3);
+  transform: translateX(3px);
+}
+.kz-jstep-card.active {
+  background: #FFFFFF;
+  border-color: #4B45FF;
+  box-shadow: 0 10px 28px rgba(75, 69, 255, 0.12);
+}
+.kz-jstep-num {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #ECEEF4;
+  color: #374151;
+  font-size: 13.5px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  transition: all 0.2s ease;
+}
+.kz-jstep-card.active .kz-jstep-num {
+  background: #4B45FF;
+  color: #fff;
+}
+.kz-jstep-tag {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #6B7280;
+  margin-bottom: 2px;
+}
+.kz-jstep-card.active .kz-jstep-tag { color: #4B45FF; }
+.kz-jstep-copy h4 { margin: 0 0 3px; font-size: 15.5px; font-weight: 700; color: #141414; }
+.kz-jstep-copy p { margin: 0; font-size: 13px; color: #5F6572; line-height: 1.45; }
+.kz-jstep-arrow {
+  font-size: 18px;
+  font-weight: 700;
+  color: #9CA3AF;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+.kz-jstep-card.active .kz-jstep-arrow { color: #4B45FF; transform: translateX(3px); }
+
+.kz-jsteps-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.kz-journey-grid .kz-mini-step {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.kz-showcase-box { padding: 48px 42px !important; }
+
+/* 7. EMI Calculator Equal Height & Uncrowded Tenure Toggle */
+.kz-emi-wrap {
+  align-items: stretch !important;
+}
+.kz-emi-result-card {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+}
+.kz-unit-toggle { gap: 2px; }
+.kz-emi-num-box.sm { width: 66px; }
+
+/* 8. Testimonials Equal Baseline */
+.kz-testimonial-grid { align-items: stretch !important; }
+.kz-testi-card { height: 100% !important; }
+.kz-testi-author { margin-top: auto !important; }
+
+/* 9. FAQ & Footer Contrast / Tight Gap */
+.kz-faq-list { max-width: 960px !important; }
+.kz-footer { margin-top: 0 !important; }
+.kz-footer-bottom p { color: rgba(255, 255, 255, 0.72) !important; }
+.kz-section:last-of-type { padding-bottom: 56px !important; }
+
+/* 10. Product Detail Pages — Top-Aligned Hero, Full-Width Photos & Centered Tabs */
+.kz-detail-hero-grid { align-items: start !important; gap: 36px !important; }
+.kz-detail-visual {
+  max-width: 100% !important;
+  width: 100% !important;
+  height: 260px !important;
+  margin-top: 22px !important;
+  background: #E8EAEE !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kz-detail-visual img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+.kz-detail-visual.is-portrait-fit {
+  background: #E8EAEE !important;
+  height: 290px !important;
+}
+.kz-detail-visual.is-portrait-fit img {
+  object-fit: cover !important;
+  object-position: 62% 68% !important;
+  background: #E8EAEE !important;
+}
+.kz-detail-visual.is-studio-fit {
+  background: #F2F3F6 !important;
+}
+.kz-detail-visual.is-studio-fit img {
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+.kz-subnav-links { gap: 10px !important; }
+.kz-doc-tabs { justify-content: center !important; }
+.kz-spec-table td:first-child { width: 28% !important; }
+
+/* 11. Credit Cards — Equal Row Heights & Matching Button Heights */
+.kz-cards-grid { align-items: stretch !important; }
+.kz-cc-card { height: 100% !important; }
+.kz-cc-highlight {
+  min-height: 54px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+.kz-cc-features { flex: 1 !important; }
+.kz-cc-actions .kz-btn,
+.kz-cc-actions .kz-cc-cmp-btn {
+  height: 44px !important;
+  min-height: 44px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+/* 12. Dedicated Flow Pages & Pricing Symmetry */
+.kz-flow-split { align-items: stretch !important; }
+.kz-trust-rail { height: 100% !important; display: flex; flex-direction: column; }
+.kz-rail-rating { margin-top: auto !important; }
+.kz-input, .kz-input-prefix { height: 46px !important; box-sizing: border-box !important; }
+.kz-input-prefix.is-prefilled { border-color: rgba(0, 0, 0, 0.14) !important; background: #F7F7FC !important; }
+
+.kz-pricing-grid {
+  grid-template-columns: 1fr 1fr !important;
+  align-items: stretch !important;
+  gap: 24px !important;
+}
+.kz-pricing-left-card {
+  background: #F7F7FA;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 22px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.kz-pricing-card { display: flex; flex-direction: column; justify-content: space-between; }
+.kz-pricing-footnote { color: rgba(255, 255, 255, 0.8) !important; }
+
+/* Mobile & Tablet Responsive Rules for New Layouts */
+@media (max-width: 1080px) {
+  .kz-bento { grid-template-columns: 1fr !important; }
+  .kz-bento-right { grid-template-rows: auto auto !important; }
+  .kz-bento-card.is-tall { min-height: 410px !important; }
+  .kz-journey-grid { grid-template-columns: 1fr !important; gap: 28px !important; }
+  .kz-pricing-grid { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 768px) {
+  .kz-bento-row-2 { grid-template-columns: 1fr !important; }
+  .kz-bento-row-2 .kz-bento-card { grid-template-columns: 1.1fr 0.9fr !important; min-height: 200px !important; }
+  .kz-bento-row-2 .kz-bento-img-col { min-height: 200px !important; }
+  .kz-bento-row-4 { grid-template-columns: 1fr 1fr !important; }
+  .kz-partner-banner { grid-template-columns: 1fr !important; }
+  .kz-partner-banner-img { display: block !important; height: 210px !important; min-height: 0 !important; }
+  .kz-partner-banner-copy { padding: 24px 20px !important; }
+  .kz-journey-grid .kz-steps-grid-4 { grid-template-columns: 1fr !important; }
+  .kz-detail-visual { height: 220px !important; }
+  .kz-bento-card.is-tall .kz-pl-stage { height: 260px !important; }
+}
+@media (max-width: 480px) {
+  .kz-bento-row-2 .kz-bento-card { grid-template-columns: 1fr !important; }
+  .kz-bento-row-2 .kz-bento-img-col { height: 185px !important; min-height: 0 !important; }
+}

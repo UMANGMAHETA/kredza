@@ -1,0 +1,1362 @@
+/* ============================================================
+   KREDZA - Executive Neutral Fintech Theme (Balanced Brand Color)
+   90% Pure White (#FFFFFF) & Calm Pearl Gray (#F7F8FA)
+   7%  Midnight Navy (#0C1524 — exact Kredza logo wordmark)
+   3%  Surgical Electric Indigo (#4B45FF — accents only, NO blue wash!)
+   Volt Lime (#DCFF55): Strictly logo mark & tiny live dots
+   ============================================================ */
+
+:root {
+  --kz-navy: #0C1524;
+  --kz-indigo: #4B45FF;
+  --kz-indigo-dark: #3B35E6;
+  --kz-indigo-soft: #EEF0FF;
+  --kz-surface: #FFFFFF;
+  --kz-surface-alt: #F7F8FA;
+  --kz-border: #E5E7EB;
+  --kz-border-strong: #D1D5DB;
+  --kz-text: #0C1524;
+  --kz-text-muted: #4B5563;
+  --kz-text-light: #6B7280;
+}
+
+body {
+  background: #FFFFFF !important;
+  color: var(--kz-text) !important;
+}
+
+/* Anchor jump offset so sticky header / product sub-nav never clips headings */
+section[id], div[id] { scroll-margin-top: 112px !important; }
+
+/* Exact Phone Frame Screen Corner Fix (matched to 49px/507x1024 bezel curve) */
+.kz-phone-uploaded-screen {
+  top: 1.4% !important;
+  bottom: 1.4% !important;
+  left: 5.15% !important;
+  right: 4.95% !important;
+  border-radius: 10.6% / 5.1% !important;
+  background: linear-gradient(180deg, #161F30 0%, #0C1524 100%) !important;
+}
+.pm-phone-screen {
+  border-radius: 10.6% / 5.1% !important;
+}
+
+/* Top Trust Strip — Refined Midnight Navy (matches wordmark) */
+.kz-top-strip {
+  background: #0C1524 !important;
+  color: rgba(255, 255, 255, 0.88) !important;
+}
+.kz-top-strip a { color: #FFFFFF !important; font-weight: 600 !important; text-decoration: underline; text-underline-offset: 2px; }
+.kz-strip-dot { background: #DCFF55 !important; }
+
+/* Floating Crisp White Header */
+.kz-header-inner {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid #E5E7EB !important;
+  box-shadow: 0 4px 18px rgba(12, 21, 36, 0.05) !important;
+}
+.kz-nav-link { color: #374151 !important; font-weight: 500 !important; }
+.kz-nav-link:hover, .kz-nav-link.active {
+  background: #F3F4F6 !important;
+  color: #0C1524 !important;
+  font-weight: 600 !important;
+}
+.kz-header-actions .kz-btn-outline {
+  background: #FFFFFF !important;
+  border: 1px solid #D1D5DB !important;
+  color: #111827 !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+.kz-header-actions .kz-btn-outline:hover {
+  background: #F9FAFB !important;
+  border-color: #0C1524 !important;
+  color: #0C1524 !important;
+}
+.kz-header-actions .kz-btn-dark {
+  background: #0C1524 !important;
+  border-color: #0C1524 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 12px rgba(12, 21, 36, 0.14) !important;
+}
+.kz-header-actions .kz-btn-dark:hover {
+  background: #4B45FF !important;
+  border-color: #4B45FF !important;
+}
+
+/* Primary Buttons — Executive Midnight Navy (hover shifts cleanly to subtle Kredza Indigo) */
+.kz-btn-dark,
+.kz-btn-primary {
+  background: #0C1524 !important;
+  border-color: #0C1524 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 12px rgba(12, 21, 36, 0.12) !important;
+  font-weight: 600 !important;
+}
+.kz-btn-dark:hover,
+.kz-btn-primary:hover {
+  background: #4B45FF !important;
+  border-color: #4B45FF !important;
+  box-shadow: 0 8px 20px rgba(75, 69, 255, 0.22) !important;
+}
+.kz-btn-lime,
+.pm-btn-sand {
+  background: #FFFFFF !important;
+  border: 1px solid #FFFFFF !important;
+  color: #0C1524 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 14px rgba(12, 21, 36, 0.1) !important;
+}
+.kz-btn-lime:hover,
+.pm-btn-sand:hover {
+  background: #F3F4F6 !important;
+  color: #0C1524 !important;
+}
+
+/* Neutral Badges (reserve Indigo tint strictly for featured pills) */
+.kz-pill-lime,
+.kb-prod-badge,
+.kz-pill-indigo {
+  background: #F3F4F6 !important;
+  color: #374151 !important;
+  border: 1px solid #E5E7EB !important;
+}
+.kb-prod-badge.is-purple {
+  background: #EEF0FF !important;
+  color: #4B45FF !important;
+  border: 1px solid rgba(75, 69, 255, 0.18) !important;
+}
+.kz-txt-indigo { color: #4B45FF !important; }
+
+/* 1. HERO — Clean Crisp White & Soft Pearl Gray (ZERO Blue Wash!) */
+.kb-hero {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(75, 69, 255, 0.045), transparent 40%),
+    linear-gradient(180deg, #FFFFFF 0%, #F9FAFB 100%) !important;
+  color: #0C1524 !important;
+  padding: 46px 0 44px !important;
+  border-bottom: 1px solid #E5E7EB;
+}
+.kb-hero-top h1 { color: #0C1524 !important; }
+.kb-hero-top h1 span {
+  background: none !important;
+  -webkit-text-fill-color: #4B45FF !important;
+  color: #4B45FF !important;
+}
+.kb-hkpi-ic {
+  width: 40px !important;
+  height: 40px !important;
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  color: #0C1524 !important;
+  box-shadow: 0 2px 8px rgba(12, 21, 36, 0.04);
+  display: grid !important;
+  place-items: center !important;
+}
+.kb-hkpi strong { color: #0C1524 !important; }
+.kb-hkpi span { color: #6B7280 !important; }
+
+.kb-hero-banner,
+.kb-hero-banner.is-slide2 {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  box-shadow: 0 14px 36px rgba(12, 21, 36, 0.06) !important;
+}
+.kb-hero-banner h2 { color: #0C1524 !important; }
+.kb-hero-banner p { color: #4B5563 !important; }
+.kb-slider-dots button { background: #D1D5DB !important; }
+.kb-slider-dots button.active { background: #0C1524 !important; }
+
+/* Crisp Neutral Quick Product Cards inside Light Hero */
+.kb-glass-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  box-shadow: 0 4px 14px rgba(12, 21, 36, 0.03) !important;
+}
+.kb-glass-card:hover {
+  background: #FFFFFF !important;
+  border-color: #0C1524 !important;
+  box-shadow: 0 12px 26px rgba(12, 21, 36, 0.07) !important;
+}
+.kb-glass-ic {
+  width: 38px !important;
+  height: 38px !important;
+  background: #F3F4F6 !important;
+  color: #0C1524 !important;
+  display: grid !important;
+  place-items: center !important;
+}
+.kb-glass-card:hover .kb-glass-ic {
+  background: #EEF0FF !important;
+  color: #4B45FF !important;
+}
+.kb-glass-pill {
+  background: #F3F4F6 !important;
+  color: #374151 !important;
+  border: 1px solid #E5E7EB !important;
+}
+.kb-glass-card h3 { color: #0C1524 !important; }
+.kb-glass-card p { color: #6B7280 !important; }
+.kb-glass-btn {
+  border: 1px solid #D1D5DB !important;
+  color: #0C1524 !important;
+  font-weight: 600 !important;
+}
+.kb-glass-card:hover .kb-glass-btn {
+  background: #0C1524 !important;
+  border-color: #0C1524 !important;
+  color: #FFFFFF !important;
+}
+
+/* 2. PROMO BANNER — Executive Dark Slate with Subtle Brand Whisper (No Screaming Blue Slab!) */
+.kb-promo-card {
+  background:
+    radial-gradient(circle at 0% 0%, rgba(75, 69, 255, 0.24), transparent 52%),
+    linear-gradient(135deg, #111827 0%, #1F2937 100%) !important;
+  box-shadow: 0 16px 36px rgba(12, 21, 36, 0.12) !important;
+}
+.kb-promo-copy .pm-eyebrow { color: #DCFF55 !important; }
+.kb-promo-copy li::before { color: #DCFF55 !important; }
+
+/* 3. PRODUCT CARDS — Clean 3x3 Minimalist Bento Grid (Reference Style + Kredza Lime CTA Card) */
+.kz-prod-bento-band {
+  background: #F7F8FA !important;
+  border-top: 1px solid #EAECF0;
+  border-bottom: 1px solid #EAECF0;
+  padding: 62px 0 66px !important;
+}
+.kz-pb-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+.kz-pb-eyebrow {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4B45FF;
+  background: #EEF0FF;
+  border: 1px solid rgba(75, 69, 255, 0.14);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.kz-pb-head h2 {
+  margin: 0;
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  color: #0C1524;
+  letter-spacing: -0.03em;
+  line-height: 1.14;
+}
+.kz-pb-hl {
+  position: relative;
+  color: #4B45FF;
+  display: inline-block;
+}
+.kz-pb-hl::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2px;
+  height: 5px;
+  border-radius: 999px;
+  background: #DCFF55;
+  z-index: -1;
+}
+.kz-pb-sub {
+  margin: 0;
+  max-width: 390px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6B7280;
+}
+.kz-pb-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.kz-pb-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 20px;
+  padding: 24px 24px 22px;
+  box-shadow: 0 2px 10px rgba(12, 21, 36, 0.025);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  min-height: 196px;
+}
+.kz-pb-card:hover {
+  transform: translateY(-3px);
+  border-color: #D1D5DB;
+  box-shadow: 0 14px 30px rgba(12, 21, 36, 0.065);
+}
+.kz-pb-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.kz-pb-ic {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: #F3F4F6;
+  color: #0C1524;
+  display: grid;
+  place-items: center;
+  transition: all 0.2s ease;
+}
+.kz-pb-card:hover .kz-pb-ic {
+  background: #EEF0FF;
+  color: #4B45FF;
+}
+.kz-pb-tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #F7F8FA;
+  border: 1px solid #E5E7EB;
+  color: #4B5563;
+}
+.kz-pb-tag.is-accent {
+  background: #EEF0FF;
+  border-color: rgba(75, 69, 255, 0.16);
+  color: #4B45FF;
+}
+.kz-pb-card h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #0C1524;
+  letter-spacing: -0.01em;
+}
+.kz-pb-card p {
+  margin: 0 0 18px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6B7280;
+}
+.kz-pb-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #4B45FF;
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+.kz-pb-card:hover .kz-pb-link {
+  color: #0C1524;
+  transform: translateX(3px);
+}
+
+/* Signature 6th / Last Accent Card — Deep Dark Blue & Black Gradient */
+.kz-pb-card.kz-pb-cta-card {
+  background: linear-gradient(140deg, #070B14 0%, #0E1B3A 55%, #162B5C 100%);
+  border-color: rgba(255, 255, 255, 0.08);
+  justify-content: space-between;
+  box-shadow: 0 14px 32px rgba(7, 11, 20, 0.16);
+}
+.kz-pb-card.kz-pb-cta-card:hover {
+  border-color: rgba(75, 69, 255, 0.45);
+  box-shadow: 0 18px 38px rgba(7, 11, 20, 0.24);
+}
+.kz-pb-card.kz-pb-cta-card h3 {
+  font-size: 20px;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+.kz-pb-card.kz-pb-cta-card p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13.5px;
+  margin-bottom: 22px;
+}
+.kz-pb-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: #0C1524;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 0.18s ease, background 0.18s ease, color 0.18s ease;
+}
+.kz-pb-card.kz-pb-cta-card:hover .kz-pb-cta-btn {
+  background: #EEF0FF;
+  color: #0C1524;
+  transform: translateX(2px);
+}
+
+@media (max-width: 980px) {
+  .kz-pb-grid { grid-template-columns: repeat(2, 1fr); }
+  .kz-pb-card.kz-pb-cta-card { grid-column: span 2; min-height: 150px; }
+}
+@media (max-width: 640px) {
+  .kz-prod-bento-band { padding: 44px 0 48px !important; }
+  .kz-pb-grid { grid-template-columns: 1fr; }
+  .kz-pb-card.kz-pb-cta-card { grid-column: span 1; }
+}
+
+/* Stacking safety for underline accent */
+.kz-pb-hl { z-index: 0; }
+
+/* 5+1 Expandable Products State */
+.kz-pb-card.kz-pb-cta-card {
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+}
+.kz-pb-extra.is-hidden {
+  display: none !important;
+}
+.kz-pb-extra.is-shown {
+  animation: kzPbFadeUp 0.3s ease both;
+}
+@keyframes kzPbFadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Keep legacy product icon utilities */
+.kb-prod-card {
+  border: 1px solid #E5E7EB !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 4px rgba(12, 21, 36, 0.02) !important;
+}
+.kb-prod-card:hover {
+  border-color: #4B45FF !important;
+  box-shadow: 0 12px 26px rgba(12, 21, 36, 0.06) !important;
+}
+.kb-prod-ic {
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 14px !important;
+  background: #F3F4F6 !important;
+  color: #0C1524 !important;
+  display: grid !important;
+  place-items: center !important;
+}
+.kb-prod-card:hover .kb-prod-ic {
+  background: #4B45FF !important;
+  color: #FFFFFF !important;
+}
+.kb-prod-ic svg, .kb-why-ic svg, .kb-elig-ic svg, .kb-calc-ic svg, .kb-glass-ic svg, .kb-hkpi-ic svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+/* 4. OFFER RIBBON — Crisp Neutral Callout */
+.kb-ribbon {
+  background: #F7F8FA !important;
+  border: 1px solid #E5E7EB !important;
+  color: #0C1524 !important;
+}
+.kb-ribbon h3 { color: #0C1524 !important; }
+.kb-ribbon p { color: #4B5563 !important; }
+.kb-ribbon .pm-btn-sand {
+  background: #0C1524 !important;
+  border-color: #0C1524 !important;
+  color: #FFFFFF !important;
+}
+.kb-ribbon .pm-btn-sand:hover {
+  background: #4B45FF !important;
+  border-color: #4B45FF !important;
+  color: #FFFFFF !important;
+}
+
+/* 5. WHY CHOOSE KREDZA — Calm Pearl Gray */
+.kb-why-band { background: #F7F8FA !important; border-top: 1px solid #EAECF0; border-bottom: 1px solid #EAECF0; }
+.kb-why-card { border: 1px solid #E5E7EB !important; background: #FFFFFF !important; box-shadow: none !important; }
+.kb-why-ic {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 11px !important;
+  background: #F3F4F6 !important;
+  color: #0C1524 !important;
+  display: grid !important;
+  place-items: center !important;
+}
+
+/* 6. ELIGIBILITY CARDS — Clean White Band */
+.kb-elig-card {
+  background: #F7F8FA !important;
+  border: 1px solid #E5E7EB !important;
+}
+.kb-elig-ic {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  color: #0C1524 !important;
+  display: grid !important;
+  place-items: center !important;
+}
+
+/* 7. INTERACTIVE PHONE STEPS — Creative Studio Stage */
+.pm-steps-band {
+  background: #F7F8FA !important;
+  border-top: 1px solid #EAECF0;
+  border-bottom: 1px solid #EAECF0;
+  padding: 58px 0 !important;
+}
+.kz-journey-stage {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 30px;
+  padding: 46px 38px 42px;
+  box-shadow: 0 24px 60px rgba(12, 21, 36, 0.045);
+  overflow: hidden;
+}
+.kz-journey-dots-bg {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(12, 21, 36, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(circle at 50% 54%, #000 0%, rgba(0, 0, 0, 0.45) 45%, transparent 78%);
+  mask-image: radial-gradient(circle at 50% 54%, #000 0%, rgba(0, 0, 0, 0.45) 45%, transparent 78%);
+  pointer-events: none;
+  z-index: 0;
+}
+.kz-journey-head,
+.kz-jstage-grid,
+.kz-journey-actions {
+  position: relative;
+  z-index: 2;
+}
+.kz-journey-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 38px;
+}
+.kz-journey-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: #F7F8FA;
+  border: 1px solid #E5E7EB;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #374151;
+  margin-bottom: 14px;
+}
+.kz-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4B45FF;
+  box-shadow: 0 0 0 4px rgba(75, 69, 255, 0.16);
+}
+.kz-journey-head h2 {
+  margin: 0 0 10px;
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  color: #0C1524;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+.kz-journey-head p {
+  margin: 0 auto 16px;
+  font-size: 14.5px;
+  color: #6B7280;
+}
+.kz-journey-chips {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.kz-journey-chips span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #374151;
+  box-shadow: 0 2px 6px rgba(12, 21, 36, 0.025);
+}
+.kz-journey-chips svg { color: #4B45FF; }
+
+/* 3-Col Connected Stage Grid */
+.pm-steps-3col.kz-jstage-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 340px 1fr !important;
+  align-items: center !important;
+  gap: 28px !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+}
+.pm-side-steps {
+  display: grid !important;
+  gap: 18px !important;
+}
+
+/* Tactile Interactive Step Cards w/ Connector Line + Active Progress Bar */
+.pm-steps-3col .kz-jstep-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+  text-align: left;
+  padding: 20px 20px 22px !important;
+  border-radius: 18px !important;
+  border: 1px solid #E5E7EB !important;
+  background: #F9FAFB !important;
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+  overflow: visible;
+}
+.pm-steps-3col .kz-jstep-card:hover {
+  background: #FFFFFF !important;
+  border-color: #D1D5DB !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(12, 21, 36, 0.05) !important;
+}
+.pm-steps-3col .kz-jstep-card.active {
+  background: #FFFFFF !important;
+  border-color: #0C1524 !important;
+  box-shadow: 0 18px 40px rgba(12, 21, 36, 0.09) !important;
+  transform: translateY(-2px);
+}
+.pm-steps-3col .kz-jstep-num {
+  width: 38px !important;
+  height: 38px !important;
+  border-radius: 12px !important;
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB;
+  color: #4B5563 !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  display: grid !important;
+  place-items: center !important;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+.pm-steps-3col .kz-jstep-card.active .kz-jstep-num {
+  background: #0C1524 !important;
+  border-color: #0C1524 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 6px 14px rgba(12, 21, 36, 0.2);
+}
+.kz-jstep-copy { flex: 1; min-width: 0; }
+.kz-jstep-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+.kz-jstep-tag {
+  font-size: 10.5px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6B7280 !important;
+}
+.pm-steps-3col .kz-jstep-card.active .kz-jstep-tag { color: #4B45FF !important; }
+.kz-jstep-pill {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  color: #4B5563;
+  white-space: nowrap;
+}
+.pm-steps-3col .kz-jstep-card.active .kz-jstep-pill {
+  background: #EEF0FF;
+  border-color: rgba(75, 69, 255, 0.22);
+  color: #4B45FF;
+}
+.kz-jstep-copy h4 {
+  margin: 0 0 5px !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #0C1524 !important;
+  line-height: 1.25;
+}
+.kz-jstep-copy p {
+  margin: 0 !important;
+  font-size: 12.6px !important;
+  line-height: 1.5 !important;
+  color: #6B7280 !important;
+}
+/* Active Bottom Progress Bar */
+.kz-jstep-bar {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 0;
+  height: 3px;
+  border-radius: 999px;
+  background: transparent;
+  overflow: hidden;
+}
+.pm-steps-3col .kz-jstep-card.active .kz-jstep-bar::after {
+  content: '';
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #0C1524 0%, #4B45FF 100%);
+  transform-origin: left center;
+  animation: kzStepFill 4.5s linear forwards;
+}
+@keyframes kzStepFill {
+  0%   { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+
+/* Connector Pointer Line from Active Card -> Center Phone */
+.kz-jside-left .kz-jstep-card.active::after,
+.kz-jside-right .kz-jstep-card.active::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 34px;
+  height: 2px;
+  background: linear-gradient(90deg, #0C1524, #4B45FF);
+  pointer-events: none;
+  z-index: 4;
+}
+.kz-jside-left .kz-jstep-card.active::after { right: -34px; }
+.kz-jside-right .kz-jstep-card.active::after { left: -34px; background: linear-gradient(90deg, #4B45FF, #0C1524); }
+.kz-jside-left .kz-jstep-card.active::before,
+.kz-jside-right .kz-jstep-card.active::before {
+  content: '';
+  position: absolute;
+  top: calc(50% - 4px);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #4B45FF;
+  box-shadow: 0 0 0 4px rgba(75, 69, 255, 0.18);
+  z-index: 5;
+}
+.kz-jside-left .kz-jstep-card.active::before { right: -38px; }
+.kz-jside-right .kz-jstep-card.active::before { left: -38px; }
+
+/* Center Phone Pedestal w/ Studio Halo Rings & Glass Floating Chips */
+.kz-jphone-pedestal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 0 4px;
+}
+.kz-pedestal-ring {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+.kz-ring-1 {
+  width: 332px;
+  height: 332px;
+  border: 1px dashed rgba(12, 21, 36, 0.11);
+}
+.kz-ring-2 {
+  width: 420px;
+  height: 420px;
+  border: 1px solid rgba(12, 21, 36, 0.055);
+}
+.kz-pedestal-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(75, 69, 255, 0.09) 0%, rgba(75, 69, 255, 0.02) 48%, transparent 72%);
+  pointer-events: none;
+  z-index: 0;
+}
+.kz-jphone-pedestal .kz-phone-uploaded {
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 26px 40px rgba(12, 21, 36, 0.18));
+}
+.kz-float-badge {
+  position: absolute;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border: 1px solid #E5E7EB;
+  border-radius: 13px;
+  padding: 8px 12px;
+  box-shadow: 0 12px 26px rgba(12, 21, 36, 0.08);
+  pointer-events: none;
+}
+.kz-fb-top { top: 14px; right: -84px; }
+.kz-fb-bot { bottom: 38px; left: -88px; }
+.kz-fb-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.kz-fb-dot.green { background: #10B981; box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.16); }
+.kz-fb-dot.indigo { background: #4B45FF; box-shadow: 0 0 0 4px rgba(75, 69, 255, 0.16); }
+.kz-float-badge strong { display: block; font-size: 11px; color: #0C1524; line-height: 1.15; font-weight: 700; }
+.kz-float-badge small { display: block; font-size: 10px; color: #6B7280; margin-top: 1px; }
+
+.kz-ph-cta { background: #4B45FF !important; color: #FFFFFF !important; }
+.kz-ph-offer-tag {
+  background: rgba(74, 222, 128, 0.16) !important;
+  color: #86EFAC !important;
+  border: 1px solid rgba(74, 222, 128, 0.35);
+}
+.kz-ph-field.is-highlight {
+  background: rgba(75, 69, 255, 0.16) !important;
+  border-color: rgba(165, 162, 255, 0.42) !important;
+}
+.kz-ph-field.is-highlight strong { color: #C7C5FF !important; }
+.kz-ph-otp-cell { border-color: rgba(165, 162, 255, 0.46) !important; }
+.kz-ph-progress-meta { color: #C7C5FF !important; }
+.kz-ph-bar span { background: linear-gradient(90deg, #4B45FF, #DCFF55) !important; }
+.kz-phone-dots { position: relative; z-index: 3; margin-top: 16px; }
+.kz-phone-dots button { background: #D1D5DB !important; }
+.kz-phone-dots button.active { background: #0C1524 !important; }
+
+.kz-journey-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+.kz-journey-actions .kz-btn-outline {
+  background: #FFFFFF !important;
+  border: 1px solid #D1D5DB !important;
+  color: #0C1524 !important;
+}
+.kz-journey-actions .kz-btn-outline:hover {
+  border-color: #0C1524 !important;
+  background: #F9FAFB !important;
+}
+
+@media (max-width: 1120px) {
+  .pm-steps-3col.kz-jstage-grid { grid-template-columns: 1fr 296px 1fr !important; gap: 18px !important; }
+  .kz-jside-left .kz-jstep-card.active::after,
+  .kz-jside-right .kz-jstep-card.active::after,
+  .kz-jside-left .kz-jstep-card.active::before,
+  .kz-jside-right .kz-jstep-card.active::before { display: none; }
+  .kz-fb-top { right: -2px; }
+  .kz-fb-bot { left: -2px; }
+}
+@media (max-width: 900px) {
+  .kz-journey-stage { padding: 32px 18px 30px; border-radius: 22px; }
+  .pm-steps-3col.kz-jstage-grid { grid-template-columns: 1fr !important; gap: 22px !important; }
+  .kz-jphone-pedestal { order: -1; }
+  .kz-float-badge, .kz-ring-2 { display: none; }
+  .kz-ring-1 { width: 290px; height: 290px; }
+}
+
+/* 8. FINANCIAL CALCULATORS BAND — Pure White (Zero Blue Wash!) */
+.kb-calc-band {
+  background: #FFFFFF !important;
+  color: #0C1524 !important;
+  border-top: none !important;
+  border-bottom: none !important;
+}
+.kb-calc-band .kz-section-head h2 { color: #0C1524 !important; }
+.kb-calc-band .kz-section-head h2 span { color: #4B45FF !important; }
+.kb-calc-band .kz-section-head p { color: #6B7280 !important; }
+.kb-calc-card {
+  background: #F9FAFB !important;
+  border: 1px solid #E5E7EB !important;
+  color: #0C1524 !important;
+  box-shadow: none !important;
+}
+.kb-calc-card h3 { color: #0C1524 !important; }
+.kb-calc-card p { color: #6B7280 !important; }
+.kb-calc-card:hover {
+  background: #FFFFFF !important;
+  border-color: #0C1524 !important;
+  box-shadow: 0 10px 22px rgba(12, 21, 36, 0.06) !important;
+}
+.kb-calc-ic {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  color: #0C1524 !important;
+  display: grid !important;
+  place-items: center !important;
+}
+
+/* 9. TESTIMONIALS — 2-Row Infinite Marquee (Portrait Score Cards + Detailed Reviews) */
+.kz-testi-marquee-band {
+  background: #F7F8FA !important;
+  border-top: 1px solid #EAECF0 !important;
+  border-bottom: 1px solid #EAECF0 !important;
+  padding: 58px 0 64px !important;
+  overflow: hidden;
+}
+.kz-testi-head {
+  text-align: center;
+  margin-bottom: 34px;
+}
+.kz-testi-head h2 {
+  margin: 0 0 8px;
+  font-size: clamp(26px, 3vw, 36px);
+  color: #0C1524 !important;
+  letter-spacing: -0.025em;
+}
+.kz-testi-head p {
+  margin: 0 auto;
+  max-width: 560px;
+  font-size: 14.5px;
+  color: #6B7280;
+}
+.kz-marquee-viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  display: grid;
+  gap: 22px;
+}
+.kz-marquee-viewport::before,
+.kz-marquee-viewport::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 130px;
+  z-index: 6;
+  pointer-events: none;
+}
+.kz-marquee-viewport::before {
+  left: 0;
+  background: linear-gradient(to right, #F7F8FA 0%, rgba(247, 248, 250, 0.85) 38%, rgba(247, 248, 250, 0) 100%);
+}
+.kz-marquee-viewport::after {
+  right: 0;
+  background: linear-gradient(to left, #F7F8FA 0%, rgba(247, 248, 250, 0.85) 38%, rgba(247, 248, 250, 0) 100%);
+}
+.kz-marquee-track {
+  display: flex;
+  gap: 18px;
+  width: max-content;
+  will-change: transform;
+  padding: 6px 0;
+}
+.kz-marquee-left {
+  animation: kzMarqueeLeft 46s linear infinite;
+}
+.kz-marquee-right {
+  animation: kzMarqueeRight 56s linear infinite;
+}
+.kz-marquee-track:hover {
+  animation-play-state: paused;
+}
+@keyframes kzMarqueeLeft {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 9px)); }
+}
+@keyframes kzMarqueeRight {
+  0%   { transform: translateX(calc(-50% - 9px)); }
+  100% { transform: translateX(0); }
+}
+
+/* Row 1: Portrait + Credit Score Pill Card */
+.kz-tperson-card {
+  width: 212px;
+  flex-shrink: 0;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(12, 21, 36, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.kz-tperson-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(12, 21, 36, 0.08);
+}
+.kz-tperson-card > img {
+  width: 100%;
+  height: 156px;
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+}
+.kz-tperson-box {
+  position: relative;
+  margin: -22px 10px 10px;
+  background: #FFFFFF;
+  border: 1px solid #F0F2F5;
+  border-radius: 13px;
+  padding: 9px 10px 11px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(12, 21, 36, 0.06);
+}
+.kz-tscore-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #F7F8FA;
+  border: 1px solid #EAECF0;
+}
+.kz-tscore-pill .old { font-size: 10.5px; color: #9CA3AF; font-weight: 600; }
+.kz-tscore-pill .new { font-size: 12px; color: #0C1524; font-weight: 800; }
+.kz-tperson-box > strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0C1524;
+  line-height: 1.25;
+}
+.kz-tperson-box > span {
+  display: block;
+  font-size: 11px;
+  color: #6B7280;
+  margin-top: 2px;
+}
+
+/* Row 2: Detailed Customer Review Card */
+.kz-treview-card {
+  width: 288px;
+  flex-shrink: 0;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 18px;
+  padding: 18px 20px;
+  box-shadow: 0 6px 20px rgba(12, 21, 36, 0.035);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.kz-treview-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(12, 21, 36, 0.07);
+}
+.kz-treview-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 12px;
+}
+.kz-treview-head img {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center 18%;
+  flex-shrink: 0;
+  border: 1px solid #E5E7EB;
+}
+.kz-treview-head strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0C1524;
+  line-height: 1.2;
+}
+.kz-treview-meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 3px;
+  font-size: 11px;
+  color: #6B7280;
+}
+.kz-tstars {
+  color: #F59E0B;
+  letter-spacing: 0.5px;
+  font-size: 11.5px;
+}
+.kz-treview-card p {
+  margin: 0;
+  font-size: 12.8px;
+  line-height: 1.58;
+  color: #4B5563;
+}
+
+@media (max-width: 768px) {
+  .kz-testi-marquee-band { padding: 44px 0 50px !important; }
+  .kz-marquee-viewport::before,
+  .kz-marquee-viewport::after { width: 32px; }
+  .kz-tperson-card { width: 186px; }
+  .kz-tperson-card > img { height: 138px; }
+  .kz-treview-card { width: 256px; padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kz-marquee-left, .kz-marquee-right { animation: none; }
+}
+
+/* 9B. HOW DOES A PERSONAL LOAN WORK? (5-Step Horizontal Connected Flow) */
+.kz-how-band {
+  background: #F7F8FA !important;
+  border-top: 1px solid #EAECF0 !important;
+  border-bottom: 1px solid #EAECF0 !important;
+  padding: 58px 0 64px !important;
+}
+.kz-how-head {
+  margin-bottom: 34px;
+}
+.kz-how-head h2 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 2.8vw, 32px);
+  font-weight: 700;
+  color: #0C1524 !important;
+  letter-spacing: -0.02em;
+}
+.kz-how-head p {
+  margin: 0;
+  max-width: 780px;
+  font-size: 14px;
+  line-height: 1.58;
+  color: #4B5563;
+}
+.kz-how-flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr auto 1fr;
+  align-items: stretch;
+  gap: 10px;
+}
+.kz-how-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+.kz-how-icon-wrap {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border-radius: 20px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 8px 20px rgba(12, 21, 36, 0.06);
+  display: grid;
+  place-items: center;
+  color: #0C1524;
+  margin-bottom: -24px;
+  z-index: 2;
+  transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.kz-how-step:hover .kz-how-icon-wrap {
+  transform: translateY(-3px);
+  border-color: #4B45FF;
+  color: #4B45FF;
+}
+.kz-how-num {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #0C1524;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  border: 2px solid #F7F8FA;
+}
+.kz-how-card {
+  width: 100%;
+  flex: 1;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  padding: 38px 16px 22px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(12, 21, 36, 0.03);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.kz-how-step:hover .kz-how-card {
+  border-color: #D1D5DB;
+  box-shadow: 0 12px 26px rgba(12, 21, 36, 0.06);
+}
+.kz-how-card h3 {
+  margin: 0 0 8px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #0C1524;
+  line-height: 1.3;
+}
+.kz-how-card p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.56;
+  color: #6B7280;
+}
+.kz-how-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 44px;
+  color: #4B45FF;
+  flex-shrink: 0;
+}
+.kz-how-arrow svg {
+  display: block;
+}
+
+@media (max-width: 1080px) {
+  .kz-how-flow {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  .kz-how-arrow { display: none; }
+}
+@media (max-width: 680px) {
+  .kz-how-band { padding: 44px 0 48px !important; }
+  .kz-how-flow {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .kz-how-card { padding: 36px 20px 20px; }
+}
+
+/* 10. SPOTLIGHT */
+.pm-spot-tag { background: #F3F4F6 !important; color: #374151 !important; border: 1px solid #E5E7EB !important; }
+.pm-spot-card { border: 1px solid #E5E7EB !important; box-shadow: 0 2px 10px rgba(12, 21, 36, 0.03) !important; }
+
+/* 11. FAQ LEFT VISUAL CARD — Calm Slate Navy (Balanced, Not Loud Blue!) */
+.kb-faq-left-card {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(75, 69, 255, 0.22), transparent 55%),
+    linear-gradient(155deg, #161F30 0%, #0C1524 100%) !important;
+}
+.kb-faq-qmarks {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  color: #FFFFFF !important;
+}
+
+/* 12. 50+ LENDING PARTNERS — Calm Pearl Gray (Zero Blue Wash!) */
+.kb-banks-band {
+  background: #F7F8FA !important;
+  color: #0C1524 !important;
+  border-top: 1px solid #EAECF0;
+}
+.kb-banks-split h2 { color: #0C1524 !important; }
+.kb-banks-split h2 span { color: #4B45FF !important; }
+.kb-banks-split p { color: #4B5563 !important; }
+.kb-banks-split .pm-btn-sand {
+  background: #0C1524 !important;
+  border-color: #0C1524 !important;
+  color: #FFFFFF !important;
+}
+.kb-banks-split .pm-btn-sand:hover {
+  background: #4B45FF !important;
+  border-color: #4B45FF !important;
+  color: #FFFFFF !important;
+}
+.kb-bank-tile {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 2px 8px rgba(12, 21, 36, 0.025);
+}
+
+/* 13. PRICING / CHECKOUT / CLEAN WHITE FOOTER */
+.kz-pricing-card {
+  background:
+    radial-gradient(circle at 90% 10%, rgba(75, 69, 255, 0.28), transparent 52%),
+    linear-gradient(155deg, #161F30 0%, #0C1524 100%) !important;
+}
+.kz-pricing-badge {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, 0.24) !important;
+}
+.kz-check-list li::before { color: #DCFF55 !important; }
+.kz-pg-header { background: #0C1524 !important; }
+
+/* Ultra-Clean Pure White Enterprise Footer */
+.kz-footer {
+  background: #FFFFFF !important;
+  color: #0C1524 !important;
+  border-top: 1px solid #E5E7EB !important;
+}
+.kz-footer-logo-wrap { background: transparent !important; padding: 0 !important; }
+.kz-footer-brand p { color: #6B7280 !important; }
+.kz-footer-contact { color: #374151 !important; }
+.kz-footer h4 { color: #0C1524 !important; font-weight: 700 !important; }
+.kz-footer ul a { color: #6B7280 !important; }
+.kz-footer ul a:hover { color: #0C1524 !important; }
+.kz-footer-top { border-bottom-color: #E5E7EB !important; }
+.kz-footer-bottom p { color: #6B7280 !important; }
+footer.kz-footer .kz-footer-badges span {
+  background: #F7F8FA !important;
+  color: #374151 !important;
+  border: 1px solid #E5E7EB !important;
+}
+
+/* Active Tabs & Filter Chips */
+.kz-um-tab.active, .kz-doc-tab.active, .kz-chip.active, .kz-unit-toggle button.active {
+  background: #0C1524 !important;
+  border-color: #0C1524 !important;
+  color: #FFFFFF !important;
+}
+.kz-compare-bar { background: #0C1524 !important; }
+.kz-compare-bar .kz-btn-lime {
+  background: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  color: #0C1524 !important;
+}
+.kz-subnav-links a.active {
+  border-bottom-color: #4B45FF !important;
+  color: #0C1524 !important;
+}
+
+/* Neutral Form Focus (subtle indigo ring only when focused) */
+.kz-input:focus, .kz-select:focus, .kz-select-sm:focus, textarea:focus {
+  border-color: #4B45FF !important;
+  box-shadow: 0 0 0 3px rgba(75, 69, 255, 0.12) !important;
+}
+
+/* Product Hero Pills on Detail Pages */
+.kz-detail-hero {
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #E5E7EB !important;
+}
+.kz-hero-badge, .kz-trust-chip {
+  background: #F3F4F6 !important;
+  color: #374151 !important;
+  border-color: #E5E7EB !important;
+}
+
+/* Keep Featured Donut Ring & Slider Track Clean */
+.kz-emi-donut {
+  background: conic-gradient(#4B45FF var(--p, 75%), #E5E7EB 0) !important;
+}
+input[type="range"] {
+  accent-color: #0C1524 !important;
+}

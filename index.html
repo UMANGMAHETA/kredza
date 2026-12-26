@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kredza — Smart Loans, Credit Cards &amp; Dedicated Loan Agents</title>
+  <meta name="description" content="Compare instant Personal Loan, Business Loan, Home Loan, Mortgage, Machinery Loan, Balance Transfer and Credit Card offers from 50+ Indian banks and NBFCs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-kasht.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+</head>
+<body data-page="home">
+  <!-- 1. HEADER NAVBAR -->
+  <div id="kzHeaderMount"></div>
+
+  <main>
+    <!-- 2. HERO BAND (Dark Royal Purple + KPIs + Promo Slider + 4 Quick Cards) -->
+    <section class="kb-hero">
+      <div class="kz-container">
+        <div class="kb-hero-top">
+          <div>
+            <h1>Upgrade the Way<br />You Choose <span>Loans</span></h1>
+            <div class="kb-hero-kpis">
+              <div class="kb-hkpi">
+                <span class="kb-hkpi-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></span>
+                <div><strong>50+ Banks</strong><span>Verified RBI Lenders</span></div>
+              </div>
+              <div class="kb-hkpi">
+                <span class="kb-hkpi-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <div><strong>150+ Cities</strong><span>Pan-India Coverage</span></div>
+              </div>
+              <div class="kb-hkpi">
+                <span class="kb-hkpi-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <div><strong>15 Mins</strong><span>Dedicated Loan Agent</span></div>
+              </div>
+              <div class="kb-hkpi">
+                <span class="kb-hkpi-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+                <div><strong>₹420 Cr+</strong><span>Annual Loan Pipeline</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="kb-hero-banner-wrap">
+            <div class="kb-hero-banner" id="kbHeroSlide">
+              <div>
+                <h2 id="kbSlideTitle">Personal Loan up to ₹50 Lakh</h2>
+                <p id="kbSlideDesc">Instant eligibility check with live pincode auto-fill and zero impact on your CIBIL score.</p>
+                <a href="personal-loan.html" id="kbSlideCta" class="kz-btn kz-btn-dark kz-btn-sm">Check Offers →</a>
+              </div>
+              <div class="kb-hero-banner-img">
+                <img src="assets/img/credit-cards.jpg" id="kbSlideImg" alt="Featured Offer" />
+              </div>
+            </div>
+            <div class="kb-slider-dots" id="kbSlideDots">
+              <button type="button" class="active" data-slide="0" aria-label="Slide 1"></button>
+              <button type="button" data-slide="1" aria-label="Slide 2"></button>
+              <button type="button" data-slide="2" aria-label="Slide 3"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Glass Quick Product Cards -->
+        <div class="kb-hero-cards-4">
+          <a href="home-loan.html" class="kb-glass-card">
+            <div class="kb-glass-top">
+              <span class="kb-glass-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg></span>
+              <span class="kb-glass-pill">From 8.35%</span>
+            </div>
+            <div><h3>Home Loan</h3><p>Up to 90% LTV &amp; 30-year tenure.</p></div>
+            <span class="kb-glass-btn">Apply Now →</span>
+          </a>
+
+          <a href="personal-loan.html" class="kb-glass-card">
+            <div class="kb-glass-top">
+              <span class="kb-glass-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a4 4 0 0 0 0-8"/></svg></span>
+              <span class="kb-glass-pill">Instant Flow</span>
+            </div>
+            <div><h3>Personal Loan</h3><p>Up to ₹50L with 24-hr disbursal*.</p></div>
+            <span class="kb-glass-btn">Apply Now →</span>
+          </a>
+
+          <a href="business-loan.html" class="kb-glass-card">
+            <div class="kb-glass-top">
+              <span class="kb-glass-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span>
+              <span class="kb-glass-pill">Up to ₹1 Cr</span>
+            </div>
+            <div><h3>Business Loan</h3><p>Collateral-free MSME &amp; OD funding.</p></div>
+            <span class="kb-glass-btn">Apply Now →</span>
+          </a>
+
+          <a href="credit-cards.html" class="kb-glass-card">
+            <div class="kb-glass-top">
+              <span class="kb-glass-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+              <span class="kb-glass-pill">Direct Links</span>
+            </div>
+            <div><h3>Credit Cards</h3><p>Lifetime free &amp; cashback cards.</p></div>
+            <span class="kb-glass-btn">Explore →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROMO BANNER STRIP -->
+    <section class="kb-promo-wrap">
+      <div class="kz-container" data-reveal>
+        <div class="kb-promo-card">
+          <div class="kb-promo-copy">
+            <span class="pm-eyebrow" style="color:var(--pm-sand)">Dedicated Concierge</span>
+            <h2>Get a Personal Loan Agent for Just ₹999</h2>
+            <ul>
+              <li>Priority bank desk login across 50+ verified lenders</li>
+              <li>Complete document review &amp; CIBIL guidance</li>
+              <li>Live WhatsApp Channel updates till disbursal</li>
+            </ul>
+            <a href="personal-loan.html" class="kz-btn pm-btn-sand">Start Application →</a>
+          </div>
+          <div class="kb-promo-img">
+            <img src="assets/img/partner-banner.jpg" alt="Kredza Dedicated Loan Agent" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PRODUCTS SECTION — CLEAN 3x3 BENTO GRID (Reference Style + Kredza Brand Accent) -->
+    <section class="kz-prod-bento-band" id="products">
+      <div class="kz-container">
+        <div class="kz-pb-head" data-reveal>
+          <div>
+            <span class="kz-pb-eyebrow">KREDZA &mdash; FINANCIAL SOLUTIONS</span>
+            <h2>Everything You Need<br />to <span class="kz-pb-hl">Get Funded Faster.</span></h2>
+          </div>
+          <p class="kz-pb-sub">Simplifying loans, credit cards, and partner onboarding through transparent rates, live pincode auto-fill, and dedicated specialists.</p>
+        </div>
+
+        <div class="kz-pb-grid" id="kzProductsGrid">
+          <!-- Default 5 Visible Products -->
+          <a href="personal-loan.html" class="kz-pb-card" data-reveal>
+            <div class="kz-pb-top">
+              <span class="kz-pb-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a4 4 0 0 0 0-8"/></svg></span>
+              <span class="kz-pb-tag">Instant</span>
+            </div>
+            <h3>Personal Loan</h3>
+            <p>Digital flow up to ₹50L with matched bank offers.</p>
+            <span class="kz-pb-link">Explore Product &rarr;</span>
+          </a>
+
+          <a href="business-loan.html" class="kz-pb-card" data-reveal>
+            <div class="kz-pb-top">
+              <span class="kz-pb-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span>
+              <span class="kz-pb-tag is-accent">Popular</span>
+            </div>
+            <h3>Business Loan</h3>
+            <p>Collateral-free working capital &amp; OD up to ₹1 Cr.</p>
+            <span class="kz-pb-link">Explore Product &rarr;</span>
+          </a>
+
+          <a href="home-loan.html" class="kz-pb-card" data-reveal>
+            <div class="kz-pb-top">
+              <span class="kz-pb-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg></span>
+              <span class="kz-pb-tag">From 8.35%</span>
+            </div>
+            <h3>Home Loan</h3>
+            <p>Low-ROI housing finance with up to 30-yr tenure.</p>
+            <span class="kz-pb-link">Explore Product &rarr;</span>
+          </a>
+
+          <a href="mortgage-loan.html" class="kz-pb-card" data-reveal>
+            <div class="kz-pb-top">
+              <span class="kz-pb-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M9 8h1m4 0h1M9 12h1m4 0h1M9 16h6"/></svg></span>
+            </div>
+            <h3>Mortgage Loan (LAP)</h3>
+            <p>Unlock up to 75% property value for big goals.</p>
+            <span class="kz-pb-link">Explore Product &rarr;</span>
+          </a>
+
+          <a href="credit-cards.html" class="kz-pb-card" data-reveal>
+            <div class="kz-pb-top">
+              <span class="kz-pb-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+              <span class="kz-pb-tag is-accent">Direct Link</span>
+            </div>
+            <h3>Credit Cards</h3>
+            <p>Filter by bank &amp; compare lifetime free cards.</p>
+            <span class="kz-pb-link">Explore Cards &rarr;</span>
+          </a>
+
+          <!-- Extra 3 Products (revealed when user clicks "View All Products") -->
+          <a href="machinery-loan.html" class="kz-pb-card kz-pb-extra is-hidden" data-extra-product>
+            <div class="kz-pb-top">
+              <span class="kz-pb-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3"/></svg></span>
+            </div>
+            <h3>Machinery Loan</h3>
+            <p>Up to 90% equipment finance for MSME growth.</p>
+            <span class="kz-pb-link">Explore Product &rarr;</span>
+          </a>
+
+          <a href="balance-transfer.html" class="kz-pb-card kz-pb-extra is-hidden" data-extra-product>
+            <div class="kz-pb-top">
+              <span class="kz-pb-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l4 4-4 4M20 7H4M8 21l-4-4 4-4M4 17h16"/></svg></span>
+              <span class="kz-pb-tag">Save EMI</span>
+            </div>
+            <h3>Balance Transfer</h3>
+            <p>Cut existing loan interest &amp; add Top-Up cash.</p>
+            <span class="kz-pb-link">Explore Product &rarr;</span>
+          </a>
+
+          <a href="become-partner.html" class="kz-pb-card kz-pb-extra is-hidden" data-extra-product>
+            <div class="kz-pb-top">
+              <span class="kz-pb-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></span>
+              <span class="kz-pb-tag">Earn 3%</span>
+            </div>
+            <h3>Become Our Partner</h3>
+            <p>DSA &amp; CA network with direct monthly payouts.</p>
+            <span class="kz-pb-link">Join Network &rarr;</span>
+          </a>
+
+          <!-- 6th Card (Expands to 9th slot when all products are shown) -->
+          <button type="button" class="kz-pb-card kz-pb-cta-card" id="kzToggleAllProducts" aria-expanded="false">
+            <div>
+              <h3 id="kzPbCtaTitle">Explore All Products</h3>
+              <p id="kzPbCtaDesc">Discover machinery finance, balance transfer &amp; partner programs.</p>
+            </div>
+            <span class="kz-pb-cta-btn" id="kzPbCtaLabel">View All Products &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SLIM OFFER RIBBON BANNER -->
+    <section class="kb-ribbon-wrap">
+      <div class="kz-container">
+        <div class="kb-ribbon">
+          <div>
+            <h3>Compare Personal &amp; Business Loans in Under 3 Minutes</h3>
+            <p>Enter your mobile number, verify OTP, auto-fill City &amp; State by pincode, and view matched bank offers.</p>
+          </div>
+          <a href="personal-loan.html" class="kz-btn pm-btn-sand">Check Offers Now →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. "WHY CHOOSE KREDZA?" (6-CARD HORIZONTAL ROW) -->
+    <section class="kb-why-band">
+      <div class="kz-container">
+        <div class="kz-section-head" data-reveal><h2>Why Choose Kredza?</h2></div>
+        <div class="kb-why-grid-6">
+          <div class="kb-why-card"><div class="kb-why-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h4>Instant Match</h4><p>Smart offers matched across 50+ banks in seconds.</p></div>
+          <div class="kb-why-card"><div class="kb-why-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Zero CIBIL Hit</h4><p>Soft eligibility check protects your credit score.</p></div>
+          <div class="kb-why-card"><div class="kb-why-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h4>Fast Disbursal</h4><p>Typical sanctions in 24–48 hours with clean docs.</p></div>
+          <div class="kb-why-card"><div class="kb-why-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h4>100% Digital</h4><p>Separate, clean pages for every application step.</p></div>
+          <div class="kb-why-card"><div class="kb-why-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg></div><h4>Less Paperwork</h4><p>Pincode auto-fill and guided KYC verification.</p></div>
+          <div class="kb-why-card"><div class="kb-why-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h4>₹999 Specialist</h4><p>Dedicated advisor + WhatsApp Channel updates.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. "ELIGIBILITY CRITERIA" (4-CARD ROW) -->
+    <section class="kb-elig-band">
+      <div class="kz-container">
+        <div class="kz-section-head" data-reveal><h2>Eligibility Criteria</h2></div>
+        <div class="kb-elig-grid-4">
+          <div class="kb-elig-card"><div><strong>Nationality</strong><span>Resident Indian Citizen (21–65 yrs)</span></div><span class="kb-elig-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg></span></div>
+          <div class="kb-elig-card"><div><strong>Income Source</strong><span>Salaried or Self-Employed / MSME</span></div><span class="kb-elig-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span></div>
+          <div class="kb-elig-card"><div><strong>Credit Score</strong><span>680+ preferred (750+ lowest ROI)</span></div><span class="kb-elig-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 20V10M18 20V4M6 20v-4"/></svg></span></div>
+          <div class="kb-elig-card"><div><strong>Min. Income</strong><span>₹15,000+ monthly net earnings</span></div><span class="kb-elig-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a4 4 0 0 0 0-8"/></svg></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. "EASY. CONVENIENT. QUICK." (CREATIVE STUDIO STAGE + UPLOADED PHONE + 4 CLICKABLE STEPS) -->
+    <section class="pm-steps-band">
+      <div class="kz-container" id="kzInteractiveJourney">
+        <div class="kz-journey-stage">
+          <div class="kz-journey-dots-bg" aria-hidden="true"></div>
+
+          <div class="kz-journey-head" data-reveal>
+            <span class="kz-journey-eyebrow"><i class="kz-live-dot"></i> Interactive App Preview</span>
+            <h2>Easy. Convenient. <span class="kz-txt-indigo">Quick.</span></h2>
+            <p>Click any step (01–04) below to preview the exact screen live inside the phone.</p>
+            <div class="kz-journey-chips">
+              <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Under 3 mins</span>
+              <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Live Pincode API</span>
+              <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Zero CIBIL impact</span>
+            </div>
+          </div>
+
+          <div class="pm-steps-3col kz-jstage-grid">
+            <div class="pm-side-steps kz-jside-left">
+              <button type="button" class="kz-jstep-card active" data-jstep="0">
+                <div class="kz-jstep-num">01</div>
+                <div class="kz-jstep-copy">
+                  <div class="kz-jstep-meta"><span class="kz-jstep-tag">Basic Details</span><span class="kz-jstep-pill">~30 sec</span></div>
+                  <h4>Name, Mobile &amp; Amount</h4>
+                  <p>Start on a clean dedicated page with instant mobile pre-fill and loan limit selection.</p>
+                </div>
+                <span class="kz-jstep-bar" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="kz-jstep-card" data-jstep="1">
+                <div class="kz-jstep-num">02</div>
+                <div class="kz-jstep-copy">
+                  <div class="kz-jstep-meta"><span class="kz-jstep-tag">OTP Verify</span><span class="kz-jstep-pill">Instant</span></div>
+                  <h4>Mobile OTP Verification</h4>
+                  <p>Confirm number ownership securely with a quick 4-digit OTP check before proceeding.</p>
+                </div>
+                <span class="kz-jstep-bar" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <div class="kz-phone-col kz-jphone-pedestal">
+              <div class="kz-pedestal-ring kz-ring-1" aria-hidden="true"></div>
+              <div class="kz-pedestal-ring kz-ring-2" aria-hidden="true"></div>
+              <div class="kz-pedestal-glow" aria-hidden="true"></div>
+
+              <div class="kz-float-badge kz-fb-top" aria-hidden="true">
+                <span class="kz-fb-dot green"></span>
+                <div><strong>256-bit SSL</strong><small>Encrypted Flow</small></div>
+              </div>
+              <div class="kz-float-badge kz-fb-bot" aria-hidden="true">
+                <span class="kz-fb-dot indigo"></span>
+                <div><strong>380015 &rarr; GJ</strong><small>Auto-filled live</small></div>
+              </div>
+
+              <div class="kz-phone-uploaded kz-phone-float">
+                <img src="assets/img/phone-frame.png" alt="Kredza Interactive Preview" class="kz-phone-frame-bg" />
+                <div class="kz-phone-uploaded-screen kz-ph-app" id="kzPhoneScreen" aria-live="polite"></div>
+              </div>
+              <div class="kz-phone-dots" id="kzPhoneDots" role="tablist" aria-label="Step preview">
+                <button type="button" class="active" data-jstep="0" aria-label="Step 1"></button>
+                <button type="button" data-jstep="1" aria-label="Step 2"></button>
+                <button type="button" data-jstep="2" aria-label="Step 3"></button>
+                <button type="button" data-jstep="3" aria-label="Step 4"></button>
+              </div>
+            </div>
+
+            <div class="pm-side-steps kz-jside-right">
+              <button type="button" class="kz-jstep-card" data-jstep="2">
+                <div class="kz-jstep-num">03</div>
+                <div class="kz-jstep-copy">
+                  <div class="kz-jstep-meta"><span class="kz-jstep-tag">Smart API</span><span class="kz-jstep-pill">Auto-Fill</span></div>
+                  <h4>Auto-Fill Profile &amp; PAN</h4>
+                  <p>Details carry forward automatically; pincode fills your City &amp; State live via API.</p>
+                </div>
+                <span class="kz-jstep-bar" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="kz-jstep-card" data-jstep="3">
+                <div class="kz-jstep-num">04</div>
+                <div class="kz-jstep-copy">
+                  <div class="kz-jstep-meta"><span class="kz-jstep-tag">Offer + Concierge</span><span class="kz-jstep-pill">₹999 Plan</span></div>
+                  <h4>Bank Offer &amp; WhatsApp</h4>
+                  <p>Pick your bank, book your dedicated agent securely, and join our WhatsApp Channel.</p>
+                </div>
+                <span class="kz-jstep-bar" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="kz-journey-actions">
+            <a href="personal-loan.html" class="kz-btn kz-btn-dark kz-btn-lg">Get Started →</a>
+            <a href="personal-loan.html#bank-rates" class="kz-btn kz-btn-outline kz-btn-lg">Compare Bank Rates</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. DARK ROYAL PURPLE "FINANCIAL CALCULATORS" (2x3 GRID + LIVE CALC) -->
+    <section class="kb-calc-band" id="emi-calculator">
+      <div class="kz-container">
+        <div class="kz-section-head" data-reveal>
+          <h2 style="color:#FFFFFF">Financial <span style="color:var(--pm-sand)">Calculators</span></h2>
+          <p style="color:rgba(255,255,255,0.78)">Plan your monthly EMI, tenure, and total interest before you apply.</p>
+        </div>
+
+        <div class="kb-calc-grid-6">
+          <a href="personal-loan.html#emi" class="kb-calc-card"><div class="kb-calc-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2m4 0h2M8 14h2m4 0h2"/></svg></div><h3>Personal Loan EMI</h3><p>Check exact monthly EMI &amp; schedule.</p></a>
+          <a href="business-loan.html#emi" class="kb-calc-card"><div class="kb-calc-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div><h3>Business Loan EMI</h3><p>Plan MSME term loan repayments.</p></a>
+          <a href="home-loan.html#emi" class="kb-calc-card"><div class="kb-calc-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg></div><h3>Home Loan EMI</h3><p>30-year housing repayment schedule.</p></a>
+          <a href="mortgage-loan.html#emi" class="kb-calc-card"><div class="kb-calc-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M9 8h6M9 12h6M9 16h6"/></svg></div><h3>Mortgage / LAP EMI</h3><p>Estimate Loan Against Property EMI.</p></a>
+          <a href="machinery-loan.html#emi" class="kb-calc-card"><div class="kb-calc-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div><h3>Machinery Loan EMI</h3><p>Equipment ROI &amp; tenure planner.</p></a>
+          <a href="balance-transfer.html#emi" class="kb-calc-card"><div class="kb-calc-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3l4 4-4 4M20 7H4M8 21l-4-4 4-4M4 17h16"/></svg></div><h3>Balance Transfer</h3><p>Calculate savings on lower rate.</p></a>
+        </div>
+
+        <div id="kzHomeEmi" style="color:#171326"></div>
+      </div>
+    </section>
+
+    <!-- 10. TESTIMONIALS — 2-ROW INFINITE MARQUEE (Portrait Score Cards + Detailed Reviews) -->
+    <section class="kz-testi-marquee-band" id="testimonials">
+      <div class="kz-container kz-testi-head">
+        <h2>Trusted by <span class="kz-txt-indigo">Borrowers Across India</span></h2>
+        <p>Real customers who matched faster loan offers, improved eligibility, and closed disbursals with Kredza.</p>
+      </div>
+
+      <div class="kz-marquee-viewport">
+        <!-- ROW 1: PORTRAIT + SCORE IMPROVEMENT CARDS -->
+        <div class="kz-marquee-track kz-marquee-left" aria-label="Customer stories">
+          <!-- Set 1 -->
+          <div class="kz-tperson-card">
+            <img src="assets/img/cust-1b.jpg" alt="Rohan Patel" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">648</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 16.5-7.6" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">742</strong></div>
+              <strong>Rohan Patel</strong>
+              <span>Accountant &bull; Ahmedabad</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card">
+            <img src="assets/img/cust-4.jpg" alt="Sneha Menon" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">620</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 14.8-8.2" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">718</strong></div>
+              <strong>Sneha Menon</strong>
+              <span>Clinic Manager &bull; Surat</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card">
+            <img src="assets/img/cust-8.jpg" alt="Manish Ghosh" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">692</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 18-5.8" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">784</strong></div>
+              <strong>Manish Ghosh</strong>
+              <span>Software Engineer &bull; Pune</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card">
+            <img src="assets/img/cust-5.jpg" alt="Divya Singh" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">635</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 16-7.8" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">726</strong></div>
+              <strong>Divya Singh</strong>
+              <span>Boutique Owner &bull; Vadodara</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card">
+            <img src="assets/img/cust-11.jpg" alt="Vikram Desai" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">705</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 19-3.6" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">796</strong></div>
+              <strong>Vikram Desai</strong>
+              <span>CA Partner &bull; Mumbai</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card">
+            <img src="assets/img/cust-6.jpg" alt="Ritika Kulkarni" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">655</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 17-6.9" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">751</strong></div>
+              <strong>Ritika Kulkarni</strong>
+              <span>Operations Lead &bull; Bengaluru</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card">
+            <img src="assets/img/cust-3.jpg" alt="Karan Bhat" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">612</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 14-8.4" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">704</strong></div>
+              <strong>Karan Bhat</strong>
+              <span>MSME Owner &bull; Rajkot</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card">
+            <img src="assets/img/cust-14.jpg" alt="Pooja Kothari" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">678</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 17.5-6.2" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">769</strong></div>
+              <strong>Pooja Kothari</strong>
+              <span>HR Manager &bull; Jaipur</span>
+            </div>
+          </div>
+
+          <!-- Duplicate Set for Seamless Infinite Loop -->
+          <div class="kz-tperson-card" aria-hidden="true">
+            <img src="assets/img/cust-1b.jpg" alt="" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">648</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 16.5-7.6" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">742</strong></div>
+              <strong>Rohan Patel</strong>
+              <span>Accountant &bull; Ahmedabad</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card" aria-hidden="true">
+            <img src="assets/img/cust-4.jpg" alt="" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">620</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 14.8-8.2" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">718</strong></div>
+              <strong>Sneha Menon</strong>
+              <span>Clinic Manager &bull; Surat</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card" aria-hidden="true">
+            <img src="assets/img/cust-8.jpg" alt="" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">692</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 18-5.8" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">784</strong></div>
+              <strong>Manish Ghosh</strong>
+              <span>Software Engineer &bull; Pune</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card" aria-hidden="true">
+            <img src="assets/img/cust-5.jpg" alt="" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">635</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 16-7.8" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">726</strong></div>
+              <strong>Divya Singh</strong>
+              <span>Boutique Owner &bull; Vadodara</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card" aria-hidden="true">
+            <img src="assets/img/cust-11.jpg" alt="" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">705</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 19-3.6" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">796</strong></div>
+              <strong>Vikram Desai</strong>
+              <span>CA Partner &bull; Mumbai</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card" aria-hidden="true">
+            <img src="assets/img/cust-6.jpg" alt="" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">655</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 17-6.9" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">751</strong></div>
+              <strong>Ritika Kulkarni</strong>
+              <span>Operations Lead &bull; Bengaluru</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card" aria-hidden="true">
+            <img src="assets/img/cust-3.jpg" alt="" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">612</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 14-8.4" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">704</strong></div>
+              <strong>Karan Bhat</strong>
+              <span>MSME Owner &bull; Rajkot</span>
+            </div>
+          </div>
+          <div class="kz-tperson-card" aria-hidden="true">
+            <img src="assets/img/cust-14.jpg" alt="" />
+            <div class="kz-tperson-box">
+              <div class="kz-tscore-pill"><span class="old">678</span><svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M2 11a10 10 0 0 1 20 0" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><path d="M2 11a10 10 0 0 1 17.5-6.2" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg><strong class="new">769</strong></div>
+              <strong>Pooja Kothari</strong>
+              <span>HR Manager &bull; Jaipur</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROW 2: DETAILED REVIEW CARDS (OPPOSITE DIRECTION) -->
+        <div class="kz-marquee-track kz-marquee-right" aria-label="Customer reviews">
+          <!-- Set 1 -->
+          <article class="kz-treview-card">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-1b.jpg" alt="Rohan Patel" />
+              <div><strong>Rohan Patel</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>18 Dec 2026</span></div></div>
+            </div>
+            <p>Every step opened on its own clean page and my Ahmedabad pincode auto-filled city and state instantly. I hired the ₹999 dedicated loan agent, avoided random bank spam, and my HDFC personal loan was disbursed in 24 hours with a much lower ROI than my first quote.</p>
+          </article>
+          <article class="kz-treview-card">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-4.jpg" alt="Sneha Menon" />
+              <div><strong>Sneha Menon</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>12 Dec 2026</span></div></div>
+            </div>
+            <p>I needed funds for clinic renovation and had zero time to visit four banks. Kredza compared verified bank offers side by side, explained every processing fee upfront, and their advisor followed up right on the WhatsApp Channel until final credit.</p>
+          </article>
+          <article class="kz-treview-card">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-8.jpg" alt="Manish Ghosh" />
+              <div><strong>Manish Ghosh</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>04 Dec 2026</span></div></div>
+            </div>
+            <p>Used Kredza to check Balance Transfer savings on my existing personal loan. The EMI calculator showed an exact year-by-year breakup, and switching dropped my interest rate by 2.15%. Extremely transparent platform and quick advisor response.</p>
+          </article>
+          <article class="kz-treview-card">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-5.jpg" alt="Divya Singh" />
+              <div><strong>Divya Singh</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>27 Nov 2026</span></div></div>
+            </div>
+            <p>Raised ₹15 lakh collateral-free working capital for our boutique and garment unit in Vadodara at 12.5%. The ₹999 specialist reviewed our GST and bank statements beforehand so the file got approved in the very first login without delays.</p>
+          </article>
+          <article class="kz-treview-card">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-11.jpg" alt="Vikram Desai" />
+              <div><strong>Vikram Desai</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>19 Nov 2026</span></div></div>
+            </div>
+            <p>As a CA partner, referring clients for Personal, Business, Home, LAP, and Machinery loans under one Kredza desk has saved hours every week. Payout tracking and lender comparisons are far clearer than traditional DSA spreadsheets.</p>
+          </article>
+          <article class="kz-treview-card">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-6.jpg" alt="Ritika Kulkarni" />
+              <div><strong>Ritika Kulkarni</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>08 Nov 2026</span></div></div>
+            </div>
+            <p>Compared three lifetime free credit cards side by side on Kredza and applied directly on the official bank link. No unnecessary calls, no confusing hidden charges — genuinely feels like a modern, trustworthy Indian fintech brand.</p>
+          </article>
+
+          <!-- Duplicate Set for Seamless Infinite Loop -->
+          <article class="kz-treview-card" aria-hidden="true">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-1b.jpg" alt="" />
+              <div><strong>Rohan Patel</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>18 Dec 2026</span></div></div>
+            </div>
+            <p>Every step opened on its own clean page and my Ahmedabad pincode auto-filled city and state instantly. I hired the ₹999 dedicated loan agent, avoided random bank spam, and my HDFC personal loan was disbursed in 24 hours with a much lower ROI than my first quote.</p>
+          </article>
+          <article class="kz-treview-card" aria-hidden="true">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-4.jpg" alt="" />
+              <div><strong>Sneha Menon</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>12 Dec 2026</span></div></div>
+            </div>
+            <p>I needed funds for clinic renovation and had zero time to visit four banks. Kredza compared verified bank offers side by side, explained every processing fee upfront, and their advisor followed up right on the WhatsApp Channel until final credit.</p>
+          </article>
+          <article class="kz-treview-card" aria-hidden="true">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-8.jpg" alt="" />
+              <div><strong>Manish Ghosh</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>04 Dec 2026</span></div></div>
+            </div>
+            <p>Used Kredza to check Balance Transfer savings on my existing personal loan. The EMI calculator showed an exact year-by-year breakup, and switching dropped my interest rate by 2.15%. Extremely transparent platform and quick advisor response.</p>
+          </article>
+          <article class="kz-treview-card" aria-hidden="true">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-5.jpg" alt="" />
+              <div><strong>Divya Singh</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>27 Nov 2026</span></div></div>
+            </div>
+            <p>Raised ₹15 lakh collateral-free working capital for our boutique and garment unit in Vadodara at 12.5%. The ₹999 specialist reviewed our GST and bank statements beforehand so the file got approved in the very first login without delays.</p>
+          </article>
+          <article class="kz-treview-card" aria-hidden="true">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-11.jpg" alt="" />
+              <div><strong>Vikram Desai</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>19 Nov 2026</span></div></div>
+            </div>
+            <p>As a CA partner, referring clients for Personal, Business, Home, LAP, and Machinery loans under one Kredza desk has saved hours every week. Payout tracking and lender comparisons are far clearer than traditional DSA spreadsheets.</p>
+          </article>
+          <article class="kz-treview-card" aria-hidden="true">
+            <div class="kz-treview-head">
+              <img src="assets/img/cust-6.jpg" alt="" />
+              <div><strong>Ritika Kulkarni</strong><div class="kz-treview-meta"><span class="kz-tstars">★★★★★</span><span>08 Nov 2026</span></div></div>
+            </div>
+            <p>Compared three lifetime free credit cards side by side on Kredza and applied directly on the official bank link. No unnecessary calls, no confusing hidden charges — genuinely feels like a modern, trustworthy Indian fintech brand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. SPOTLIGHT HIGHLIGHTS ("Kredza × Credit Insights" — 3 Cards) -->
+    <section class="kz-section" style="padding-bottom:58px">
+      <div class="kz-container">
+        <div class="kz-section-head" data-reveal>
+          <h2>Kredza <span class="kz-txt-indigo">× Smart Credit</span></h2>
+          <p>Instant rate comparisons, eligibility insights &amp; direct credit card links.</p>
+        </div>
+        <div class="pm-spotlight-3">
+          <article class="pm-spot-card">
+            <div class="pm-spot-img"><img src="assets/img/personal-loan.jpg" alt="Personal Loan" style="object-position:center 22%" /></div>
+            <div class="pm-spot-body"><span class="pm-spot-tag">Instant Flow</span><h3>Personal Loan up to ₹50L</h3><p>Check eligibility in 2 minutes with zero CIBIL impact &amp; dedicated advisor.</p><a href="personal-loan.html" class="kz-btn kz-btn-dark kz-btn-sm" style="width:fit-content">Apply Now →</a></div>
+          </article>
+          <article class="pm-spot-card">
+            <div class="pm-spot-img"><img src="assets/img/credit-cards.jpg" alt="Credit Cards" style="object-position:center" /></div>
+            <div class="pm-spot-body"><span class="pm-spot-tag">Direct Links</span><h3>Top Lifetime Free Credit Cards</h3><p>Filter by HDFC, ICICI, SBI, Axis &amp; IDFC — compare up to 3 cards side-by-side.</p><a href="credit-cards.html" class="kz-btn kz-btn-dark kz-btn-sm" style="width:fit-content">Explore Cards →</a></div>
+          </article>
+          <article class="pm-spot-card">
+            <div class="pm-spot-img"><img src="assets/img/balance-transfer.jpg" alt="Balance Transfer" style="object-position:center" /></div>
+            <div class="pm-spot-body"><span class="pm-spot-tag">EMI Savings</span><h3>Switch &amp; Save With Balance Transfer</h3><p>Lower your existing interest rate by 1%–3% with optional Top-Up funding.</p><a href="balance-transfer.html" class="kz-btn kz-btn-dark kz-btn-sm" style="width:fit-content">Check Savings →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. HOW DOES A PERSONAL LOAN WORK? (5-Step Horizontal Connected Flow) -->
+    <section class="kz-how-band" id="how-it-works">
+      <div class="kz-container">
+        <div class="kz-how-head">
+          <h2>How Does a Personal Loan Work?</h2>
+          <p>Whether you're salaried or self-employed, Kredza helps you compare personal loan options, including instant personal loans, based on your eligibility and credit profile.</p>
+        </div>
+        <div class="kz-how-flow">
+          <div class="kz-how-step">
+            <div class="kz-how-icon-wrap">
+              <span class="kz-how-num">1</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg>
+            </div>
+            <div class="kz-how-card">
+              <h3>Check Your Eligibility</h3>
+              <p>Find out the eligible loan amount based on your income, credit score, repayment capacity, and pincode.</p>
+            </div>
+          </div>
+          <div class="kz-how-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+          <div class="kz-how-step">
+            <div class="kz-how-icon-wrap">
+              <span class="kz-how-num">2</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6M9 10h.01M15 10h.01"/></svg>
+            </div>
+            <div class="kz-how-card">
+              <h3>Compare &amp; Apply</h3>
+              <p>Compare available offers from 50+ lenders on ROI, fees, and tenure, then apply for the most suitable option.</p>
+            </div>
+          </div>
+          <div class="kz-how-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+          <div class="kz-how-step">
+            <div class="kz-how-icon-wrap">
+              <span class="kz-how-num">3</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <div class="kz-how-card">
+              <h3>Get Loan Approval</h3>
+              <p>The lender evaluates your application, verifies submitted documents and financial records, and grants approval.</p>
+            </div>
+          </div>
+          <div class="kz-how-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+          <div class="kz-how-step">
+            <div class="kz-how-icon-wrap">
+              <span class="kz-how-num">4</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a4 4 0 0 0 0-8"/></svg>
+            </div>
+            <div class="kz-how-card">
+              <h3>Final Disbursal</h3>
+              <p>On completion of the required formalities, the lender disburses the sanctioned loan amount directly to your bank.</p>
+            </div>
+          </div>
+          <div class="kz-how-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+          <div class="kz-how-step">
+            <div class="kz-how-icon-wrap">
+              <span class="kz-how-num">5</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M9 16l2 2 4-4"/></svg>
+            </div>
+            <div class="kz-how-card">
+              <h3>Repay Through EMIs</h3>
+              <p>Repay your loan smoothly through fixed monthly instalments comprising both the principal and the interest.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. "WE'RE HERE TO ANSWER ALL YOUR QUESTIONS" (2-COL FAQ SPLIT) -->
+    <section class="kz-section" id="faq" style="padding-top:56px">
+      <div class="kz-container">
+        <div class="kz-section-head" data-reveal>
+          <h2>We’re Here to Answer all Your Questions</h2>
+          <p>Quick answers about eligibility, fees, ₹999 agent plan &amp; payment safety.</p>
+        </div>
+        <div class="kb-faq-split">
+          <div class="kb-faq-left-card">
+            <div class="kb-faq-qmarks">?</div>
+            <h3>Frequently Asked Questions</h3>
+            <p>Still have questions about your loan offer? Speak directly with our support team.</p>
+            <a href="become-partner.html" class="kz-btn pm-btn-sand kz-btn-sm">Talk to an Advisor</a>
+          </div>
+          <div class="kz-faq-list" style="max-width:100%;margin:0">
+            <div class="kz-faq-item open"><button type="button" class="kz-faq-q">How does Kredza's ₹999 Dedicated Loan Agent plan work?<span class="kz-faq-icon">+</span></button><div class="kz-faq-a"><p>After comparing matched bank offers and clicking Apply on a bank, you open our ₹999 pricing page. A specialist handles documentation, priority bank login, and WhatsApp updates.</p></div></div>
+            <div class="kz-faq-item"><button type="button" class="kz-faq-q">Does checking bank offers impact my CIBIL score?<span class="kz-faq-icon">+</span></button><div class="kz-faq-a"><p>No. Offer matching uses a soft eligibility check based on your entered income, loan amount, and city.</p></div></div>
+            <div class="kz-faq-item"><button type="button" class="kz-faq-q">What happens if my ₹999 payment fails?<span class="kz-faq-icon">+</span></button><div class="kz-faq-a"><p>Your application and chosen bank stay saved. The Payment Failed page includes a Try Again button that immediately re-opens the Payment Gateway.</p></div></div>
+            <div class="kz-faq-item"><button type="button" class="kz-faq-q">How do I become a Kredza Partner?<span class="kz-faq-icon">+</span></button><div class="kz-faq-a"><p>Visit the Become Our Partner page, submit your DSA/CA details, and our Partner Desk will activate your multi-bank login code.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. DARK PURPLE "OUR 50+ LENDING PARTNERS" SPLIT -->
+    <section class="kb-banks-band">
+      <div class="kz-container kb-banks-split">
+        <div>
+          <h2>Our 50+ Lending <span style="color:var(--pm-sand)">Partners</span></h2>
+          <p>Access competitive personal, business, home, mortgage, machinery, balance transfer &amp; credit card offers from India's top banks and NBFCs under one roof.</p>
+          <a href="personal-loan.html" class="kz-btn pm-btn-sand">View All Offers →</a>
+        </div>
+        <div class="kb-bank-tiles">
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#004C8F"></span>HDFC Bank</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#E35B24"></span>ICICI Bank</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#1C5B9E"></span>SBI</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#97144D"></span>Axis Bank</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#ED1C24"></span>Kotak Bank</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#9C1D26"></span>IDFC FIRST</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#0072BC"></span>Bajaj Finserv</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#881F2E"></span>IndusInd</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#F37021"></span>Bank of Baroda</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#A20B3B"></span>PNB</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#00539B"></span>Yes Bank</div>
+          <div class="kb-bank-tile"><span class="kb-bank-tile-dot" style="background:#003366"></span>LIC HFL</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. FOOTER -->
+  <div id="kzFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/urban-widgets.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      window.KredzaWidgets.initAmortizationCalc({ rootId: 'kzHomeEmi', minAmt: 50000, maxAmt: 5000000, defaultAmt: 500000, minRate: 7.5, maxRate: 22, defaultRate: 10.5, maxYears: 10, defaultYears: 5, ctaHref: 'personal-loan.html', ctaLabel: 'Check Exact Bank Offers' });
+
+      // Hero Right Promo Slider
+      const slides = [
+        { title: 'Personal Loan up to ₹50 Lakh', desc: 'Instant eligibility check with live pincode auto-fill and zero CIBIL impact.', cta: 'Check Offers →', href: 'personal-loan.html', img: 'assets/img/credit-cards.jpg', alt: 'Personal Loan' },
+        { title: 'Business Loan up to ₹1 Crore', desc: 'Collateral-free working capital & flexi overdraft offers for growing MSMEs.', cta: 'Apply Business Loan →', href: 'business-loan.html', img: 'assets/img/partner-banner.jpg', alt: 'Business Loan' },
+        { title: 'Lifetime Free Credit Cards', desc: 'Filter by bank & category, compare up to 3 cards, and apply directly.', cta: 'Explore Cards →', href: 'credit-cards.html', img: 'assets/img/home-loan.jpg', alt: 'Credit Cards' }
+      ];
+      let idx = 0;
+      const dots = Array.from(document.querySelectorAll('#kbSlideDots button'));
+      const box = document.getElementById('kbHeroSlide');
+      function showSlide(i) {
+        idx = i;
+        const s = slides[i];
+        document.getElementById('kbSlideTitle').textContent = s.title;
+        document.getElementById('kbSlideDesc').textContent = s.desc;
+        const cta = document.getElementById('kbSlideCta');
+        cta.textContent = s.cta; cta.href = s.href;
+        const img = document.getElementById('kbSlideImg');
+        img.src = s.img; img.alt = s.alt;
+        box.classList.toggle('is-slide2', i === 1);
+        dots.forEach((d, k) => d.classList.toggle('active', k === i));
+      }
+      dots.forEach(d => d.addEventListener('click', () => showSlide(Number(d.dataset.slide))));
+      setInterval(() => showSlide((idx + 1) % slides.length), 5000);
+    });
+  </script>
+</body>
+</html>

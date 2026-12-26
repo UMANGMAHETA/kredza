@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 4: Matched Bank Offers | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+  <link rel="stylesheet" href="assets/css/flow.css" />
+</head>
+<body class="kz-flow-page">
+  <div id="flowHeaderMount"></div>
+  <main class="kz-flow-main" id="flowMain">
+    <div class="kz-flow-split is-wide">
+      <section class="kz-stage-card">
+        <div class="kz-stage-head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
+          <div>
+            <a href="apply-profile.html" class="kz-back-link">← Edit Profile Details</a>
+            <h1 id="offersHeading">Your Matched Bank Offers</h1>
+            <p>Based on your submitted income, loan amount, and city. Click Apply on your preferred bank.</p>
+          </div>
+          <span class="kz-pill kz-pill-indigo" id="offersCountPill">Loading offers...</span>
+        </div>
+
+        <div class="kz-offer-summary-bar" id="offerSummaryBar"></div>
+
+        <div class="kz-offers-toolbar">
+          <div class="kz-toolbar-controls">
+            <label class="kz-inline-ctrl">
+              <span>Loan Tenure</span>
+              <select id="offerTenure" class="kz-select-sm">
+                <option value="12">12 months (1 yr)</option>
+                <option value="24">24 months (2 yrs)</option>
+                <option value="36">36 months (3 yrs)</option>
+                <option value="48">48 months (4 yrs)</option>
+                <option value="60">60 months (5 yrs)</option>
+                <option value="72">72 months (6 yrs)</option>
+              </select>
+            </label>
+            <label class="kz-inline-ctrl">
+              <span>Sort Offers</span>
+              <select id="offerSort" class="kz-select-sm">
+                <option value="rate">Lowest Interest Rate</option>
+                <option value="emi">Lowest Monthly EMI</option>
+                <option value="approval">Highest Approval Chance</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="kz-offers-list" id="offersListWrap"></div>
+      </section>
+    </div>
+  </main>
+  <div id="flowFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/flow-pages.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => window.KredzaPages.initBankOffersPage());</script>
+</body>
+</html>

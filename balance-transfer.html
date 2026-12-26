@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balance Transfer — Reduce EMI &amp; Compare Rates | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+</head>
+<body data-page="balance">
+  <div id="kzHeaderMount"></div>
+
+  <main>
+    <section class="kz-detail-hero">
+      <div class="kz-container kz-detail-hero-grid">
+        <div>
+          <nav class="kz-breadcrumb"><a href="index.html">Home</a><span>/</span><strong>Balance Transfer</strong></nav>
+          <span class="kz-pill kz-pill-indigo">Balance Transfer + Top-Up</span>
+          <h1>Switch your loan &amp; <span class="kz-txt-indigo">save lakhs on interest</span></h1>
+          <p class="kz-detail-lead">Paying a high EMI on your existing Home Loan, Mortgage, Personal, or Business Loan? Transfer it to a lower-rate bank and unlock optional Top-Up cash.</p>
+          <div class="kz-hero-chips">
+            <span class="kz-hero-chip">Lower ROI by 1%–3%*</span>
+            <span class="kz-hero-chip">Optional Top-Up Loan</span>
+            <span class="kz-hero-chip">Minimal Paperwork</span>
+          </div>
+          <div class="kz-detail-visual is-studio-fit"><img src="assets/img/balance-transfer.jpg" alt="Balance Transfer" /></div>
+        </div>
+
+        <div class="kz-lead-card">
+          <span class="kz-pill kz-pill-lime" style="margin-bottom:10px">Free Savings Check</span>
+          <h3>Calculate Your Transfer Savings</h3>
+          <p class="kz-card-sub">Tell us your outstanding loan amount and we'll find the lowest switching offer.</p>
+          <form id="kzLeadForm" class="kz-form-grid" novalidate>
+            <div class="kz-field kz-col-2"><label>Full Name *</label><input type="text" name="name" class="kz-input" placeholder="e.g. Manish Solanki" required /></div>
+            <div class="kz-field"><label>Mobile Number *</label><div class="kz-input-prefix"><span>+91</span><input type="tel" name="mobile" maxlength="10" placeholder="10-digit mobile" required /></div></div>
+            <div class="kz-field"><label>Outstanding Loan (₹) *</label><div class="kz-input-prefix"><span>₹</span><input type="number" name="amount" value="3000000" min="100000" step="50000" required /></div></div>
+            <div class="kz-field kz-col-2"><label>Email ID</label><input type="email" name="email" class="kz-input" placeholder="you@example.com" /></div>
+            <div class="kz-field"><label>Pincode</label><input type="tel" name="pincode" class="kz-input" maxlength="6" placeholder="e.g. 390015" /><small class="kz-field-hint kz-pin-status">Auto-fills City &amp; State</small></div>
+            <div class="kz-field"><label>Existing Loan Type</label><select name="extra" class="kz-input"><option>Home Loan Balance Transfer</option><option>Mortgage / LAP Balance Transfer</option><option>Personal Loan Balance Transfer</option><option>Business Loan Balance Transfer</option></select></div>
+            <div class="kz-field"><label>City</label><input type="text" name="city" class="kz-input" placeholder="City" /></div>
+            <div class="kz-field"><label>State</label><input type="text" name="state" class="kz-input" placeholder="State" /></div>
+            <div class="kz-col-2"><button type="submit" class="kz-btn kz-btn-dark kz-btn-lg kz-btn-block">Check How Much I Can Save →</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <nav class="kz-subnav">
+      <div class="kz-container kz-subnav-inner">
+        <div class="kz-subnav-links">
+          <a href="#bank-rates" class="active">BT Bank Rates</a>
+          <a href="#emi">New EMI &amp; Schedule</a>
+          <a href="#documents">Eligibility &amp; Docs</a>
+        </div>
+        <a href="#kzLeadForm" class="kz-btn kz-btn-dark kz-btn-sm">Check Savings</a>
+      </div>
+    </nav>
+
+    <section class="kz-section" id="bank-rates">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Balance Transfer Interest Rates by Lender</h2></div>
+        <div id="kzDetailBankTable"></div>
+      </div>
+    </section>
+
+    <section class="kz-section" id="emi" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Compare Your New Lower EMI</h2></div>
+        <div id="kzDetailEmi"></div>
+      </div>
+    </section>
+
+    <section class="kz-section" id="documents" style="padding-top:0">
+      <div class="kz-container kz-two-col-lists">
+        <div class="kz-list-box"><h3>Eligibility Criteria</h3><ul class="kz-clean-list"><li>Existing loan active for at least 12 regular EMI payments</li><li>Clean repayment track record with zero recent bounces</li><li>Stable salaried or self-employed income profile</li><li>Sufficient remaining tenure so savings exceed switching fees</li></ul></div>
+        <div class="kz-list-box"><h3>Documents Required</h3><ul class="kz-clean-list"><li>Existing Loan Sanction Letter &amp; Foreclosure Statement</li><li>List of Documents (LOD) for secured loans</li><li>Last 12 months loan repayment track &amp; bank statement</li><li>Latest KYC, PAN &amp; income proofs</li></ul></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="kzFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/urban-widgets.js"></script>
+  <script src="assets/js/lead-page.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      window.KredzaLead.initLeadForm({ type: 'lead', productName: 'Balance Transfer' });
+      window.KredzaWidgets.initBankTable({ rootId: 'kzDetailBankTable', productType: 'balance', ctaHref: '#kzLeadForm', ctaLabel: 'Enquire Now' });
+      window.KredzaWidgets.initAmortizationCalc({ rootId: 'kzDetailEmi', minAmt: 100000, maxAmt: 20000000, stepAmt: 100000, defaultAmt: 3000000, minRate: 7.5, maxRate: 15, defaultRate: 8.5, maxYears: 25, defaultYears: 15, ctaHref: '#kzLeadForm', ctaLabel: 'Request Savings Report' });
+    });
+  </script>
+</body>
+</html>

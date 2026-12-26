@@ -1,0 +1,419 @@
+/* ============================================================
+   KREDZA - Motion System & Flagship Homepage Redesign Styles
+   Tasteful Apple/Stripe/ACKO motion + rock-solid mobile polish
+   ============================================================ */
+
+/* Scroll-Reveal System (always visible if JS disabled or reduced-motion) */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+[data-reveal="fade"] { transform: none; }
+[data-reveal="scale"] { transform: translateY(16px) scale(0.985); }
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+[data-delay="1"] { transition-delay: 0.08s; }
+[data-delay="2"] { transition-delay: 0.16s; }
+[data-delay="3"] { transition-delay: 0.24s; }
+[data-delay="4"] { transition-delay: 0.32s; }
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .kz-marquee-track, .kz-phone-float, .kz-live-dot, .kz-progress-fill-anim { animation: none !important; }
+}
+
+/* Subtle Top Trust Announcement Bar */
+.kz-top-strip {
+  background: #111318;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 16px;
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+.kz-top-strip-inner {
+  max-width: 1260px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.kz-strip-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #DCFF55;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.kz-top-strip a {
+  color: #DCFF55;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ---------------- Redesigned Flagship Hero ---------------- */
+.kz-home-hero {
+  padding: 28px 0 40px;
+}
+.kz-hero-intro {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: 28px;
+  align-items: end;
+  margin-bottom: 28px;
+}
+.kz-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+.kz-hero-eyebrow .kz-dot-live {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #16A34A;
+  animation: kzPulse 2.2s ease-in-out infinite;
+}
+.kz-hero-intro h1 {
+  margin: 0 0 12px;
+  font-size: clamp(34px, 4.2vw, 54px);
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  font-weight: 700;
+  color: #141414;
+}
+.kz-hero-intro h1 span { color: var(--kz-indigo); }
+.kz-hero-sub {
+  margin: 0;
+  font-size: 16px;
+  color: #5F6572;
+  max-width: 560px;
+  line-height: 1.55;
+}
+
+/* Inline Quick-Start Form Card (Right side of Hero Intro) */
+.kz-quick-start-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.055);
+  border-radius: 22px;
+  padding: 18px 20px;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.05);
+}
+.kz-qs-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 10px;
+}
+.kz-qs-label span:last-child { color: #15803D; font-weight: 600; }
+.kz-qs-row {
+  display: grid;
+  grid-template-columns: 152px 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+.kz-qs-select,
+.kz-qs-input {
+  height: 44px;
+  line-height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #FAFAFC;
+  padding: 0 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #141414;
+  min-width: 0;
+  width: 100%;
+}
+.kz-qs-select {
+  padding-right: 10px;
+  white-space: nowrap;
+}
+.kz-qs-select:focus,
+.kz-qs-input:focus {
+  outline: none;
+  border-color: #141414;
+  background: #fff;
+}
+.kz-qs-btn {
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 12px;
+  border: none;
+  background: #141414;
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+.kz-qs-btn:hover { background: #2A2E38; transform: translateY(-1px); }
+.kz-qs-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 11px;
+  font-size: 11.5px;
+  color: #6B7280;
+}
+.kz-qs-meta span { display: inline-flex; align-items: center; gap: 5px; }
+
+/* Smooth Bank Partner Infinite Marquee */
+.kz-marquee-band {
+  background: #FFFFFF;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 20px 0;
+  overflow: hidden;
+}
+.kz-marquee-head {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8C92A0;
+  margin-bottom: 14px;
+}
+.kz-marquee-viewport {
+  position: relative;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+}
+.kz-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 48px;
+  animation: kzMarquee 32s linear infinite;
+}
+.kz-marquee-viewport:hover .kz-marquee-track { animation-play-state: paused; }
+.kz-marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #4B5563;
+  white-space: nowrap;
+}
+.kz-bank-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+@keyframes kzMarquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* 4-Col KPI Trust Band */
+.kz-stats-row-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.kz-stats-row-4 .kz-stat-cell:not(:last-child) {
+  border-right: 1px solid rgba(0, 0, 0, 0.06);
+}
+.kz-stats-row-4 .kz-stat-num {
+  font-size: clamp(34px, 3.8vw, 50px);
+}
+
+/* Why Choose Kredza 4 Pillars */
+.kz-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.kz-pillar-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 22px;
+  padding: 26px 24px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+.kz-pillar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+}
+.kz-pillar-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #F4F5F9;
+  color: #141414;
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+}
+.kz-pillar-card h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; color: #141414; }
+.kz-pillar-card p { margin: 0; font-size: 13.5px; color: #5F6572; line-height: 1.5; }
+
+/* Animated Phone Float & Live Dot Pulse */
+.kz-phone-float {
+  animation: kzFloat 5.5s ease-in-out infinite;
+}
+@keyframes kzFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.kz-live-dot {
+  animation: kzPulse 2s ease-in-out infinite;
+}
+@keyframes kzPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.88); }
+}
+.kz-progress-fill-anim {
+  width: 0;
+  transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.is-revealed .kz-progress-fill-anim {
+  width: 82%;
+}
+
+/* Security & Trust Footer Strip */
+.kz-security-band {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 24px;
+  padding: 28px 32px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.kz-sec-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.kz-sec-item-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #F0FDF4;
+  color: #15803D;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.kz-sec-item strong { display: block; font-size: 13.5px; color: #141414; margin-bottom: 2px; }
+.kz-sec-item span { font-size: 12px; color: #5F6572; line-height: 1.4; }
+
+/* Mobile Swipe Hint on Tables */
+.kz-um-table-scroll {
+  -webkit-overflow-scrolling: touch;
+}
+.kz-scroll-hint {
+  display: none;
+  padding: 8px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6B7280;
+  background: #FAFAFC;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  text-align: right;
+}
+
+/* Animated Success Result Icon Pop */
+.kz-result-icon.is-success,
+.kz-result-icon.is-failed {
+  animation: kzPop 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes kzPop {
+  0% { transform: scale(0.6); opacity: 0; }
+  65% { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Subtle Card Hover Sheen on Bento */
+.kz-bento-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, rgba(255, 255, 255, 0) 35%, rgba(255, 255, 255, 0.35) 50%, rgba(255, 255, 255, 0) 65%);
+  transform: translateX(-110%);
+  transition: transform 0.7s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+.kz-bento-card:hover::after {
+  transform: translateX(110%);
+}
+
+/* Mobile Responsive Hardening */
+@media (max-width: 1080px) {
+  .kz-hero-intro { grid-template-columns: 1fr; gap: 20px; align-items: start; }
+  .kz-stats-row-4, .kz-pillars-grid, .kz-security-band { grid-template-columns: repeat(2, 1fr); }
+  .kz-stats-row-4 .kz-stat-cell:nth-child(2) { border-right: none; }
+  .kz-stats-row-4 .kz-stat-cell:nth-child(-n+2) { border-bottom: 1px solid rgba(0, 0, 0, 0.06); padding-bottom: 20px; margin-bottom: 10px; }
+}
+
+@media (max-width: 768px) {
+  .kz-scroll-hint { display: block; }
+  .kz-home-hero { padding: 18px 0 30px; }
+  .kz-top-strip { font-size: 11px; padding: 7px 12px; }
+  .kz-qs-row { grid-template-columns: 1fr; }
+  .kz-qs-btn { width: 100%; }
+  .kz-bento-card.is-tall { min-height: 310px; }
+  .kz-bento-photo.is-hero-person { width: 68%; height: 74%; right: -8px; }
+  .kz-bento-photo.is-right-wide { width: 52%; height: 84%; opacity: 0.92; }
+  .kz-bento-copy { max-width: 65% !important; }
+  .kz-bento-card.is-compact .kz-bento-copy { max-width: 100% !important; }
+  .kz-bento-card.is-compact { min-height: 210px; }
+  .kz-partner-banner { padding: 24px 20px; }
+  .kz-partner-banner-img { display: none; }
+  .kz-showcase-box { padding: 36px 20px; border-radius: 22px; }
+  .kz-emi-wrap { padding: 24px 18px; }
+  .kz-phone-mockup { width: 264px; }
+  .kz-header { padding: 10px 12px 4px; }
+  .kz-header-inner { height: 56px; padding: 0 10px 0 16px; }
+  .kz-brand-logo { height: 24px; }
+  .kz-detail-hero { padding: 20px 0 32px; }
+  .kz-hero-mobile-card, .kz-lead-card { padding: 24px 20px; border-radius: 22px; }
+  .kz-detail-visual { height: 240px !important; max-width: 100%; }
+  .kz-detail-visual img { object-position: center 10% !important; }
+  .kz-subnav-links a { padding: 12px 11px; font-size: 12.5px; }
+  .kz-compare-bar-inner { flex-direction: column; align-items: stretch; text-align: center; }
+  .kz-compare-bar-actions { justify-content: center; }
+}
+
+@media (max-width: 540px) {
+  .kz-stats-row-4, .kz-pillars-grid, .kz-security-band { grid-template-columns: 1fr; }
+  .kz-stats-row-4 .kz-stat-cell { border-right: none !important; border-bottom: 1px solid rgba(0, 0, 0, 0.06); padding: 16px 0; }
+  .kz-stats-row-4 .kz-stat-cell:last-child { border-bottom: none; }
+  .kz-bento-row-4 { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .kz-bento-card.is-compact { min-height: 196px; padding: 14px; }
+  .kz-bento-card.is-compact h3 { font-size: 14.5px; }
+  .kz-bento-card.is-compact p { font-size: 11.5px; }
+  .kz-city-grid { grid-template-columns: repeat(2, 1fr); }
+  .kz-hero-intro h1 { font-size: 30px; }
+  .kz-hero-sub { font-size: 14.5px; }
+  .kz-marquee-track { gap: 30px; }
+}

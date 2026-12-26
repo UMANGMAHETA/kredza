@@ -1,0 +1,325 @@
+/* ============================================================
+   KREDZA - Official High-Contrast Logo Brand Theme
+   Extracted directly from uploaded kredza-logo.png:
+     Midnight Navy (Wordmark): #0C1524  (deep: #070D17)
+     Electric Indigo (Box)   : #4B45FF  (dark: #3730E0, soft: #ECEBFF)
+     Volt Lime (Checkmark K) : #DCFF55  (hover: #CEF238, soft: #F4FFCC)
+     Clean Ice Canvas        : #F5F6FA
+     Pure White Surface      : #FFFFFF
+   Loaded LAST across all 17 customer pages for crisp brand unity
+   ============================================================ */
+
+:root {
+  --kz-navy: #0C1524;
+  --kz-navy-deep: #070D17;
+  --kz-navy-mid: #142038;
+  --kz-indigo: #4B45FF;
+  --kz-indigo-dark: #3730E0;
+  --kz-indigo-soft: #ECEBFF;
+  --kz-lime: #DCFF55;
+  --kz-lime-hover: #CEF238;
+  --kz-lime-soft: #F4FFCC;
+  --kz-slate-dark: #0C1524;
+  --kz-canvas: #F5F6FA;
+  --kz-surface: #FFFFFF;
+  --kz-surface-alt: #F5F6FA;
+  --kz-text: #0C1524;
+  --kz-text-muted: #526074;
+  --kz-border: rgba(12, 21, 36, 0.09);
+
+  /* Remap legacy theme tokens to official Kredza logo colors */
+  --pm-purple: #4B45FF;
+  --pm-purple-deep: #0C1524;
+  --pm-purple-mid: #4B45FF;
+  --pm-purple-soft: #ECEBFF;
+  --pm-lavender: #F3F4FF;
+  --pm-sand: #DCFF55;
+  --pm-sand-hover: #CEF238;
+  --pm-sand-soft: #F4FFCC;
+  --pm-ink: #0C1524;
+  --pm-muted: #526074;
+  --pm-border: rgba(12, 21, 36, 0.09);
+}
+
+body {
+  background: #FFFFFF !important;
+  color: var(--kz-navy) !important;
+}
+
+/* Header: Pure White Pill + Lime Admin? No -> Crisp Navy Outline + Indigo Primary! */
+.kz-header-inner {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid rgba(12, 21, 36, 0.08) !important;
+  box-shadow: 0 8px 28px rgba(12, 21, 36, 0.07) !important;
+}
+.kz-nav-link { color: var(--kz-navy) !important; font-weight: 600 !important; }
+.kz-nav-link:hover, .kz-nav-link.active {
+  background: var(--kz-indigo-soft) !important;
+  color: var(--kz-indigo) !important;
+}
+.kz-header-actions .kz-btn-outline {
+  background: var(--kz-surface-alt) !important;
+  border-color: rgba(12, 21, 36, 0.14) !important;
+  color: var(--kz-navy) !important;
+  font-weight: 700 !important;
+}
+.kz-header-actions .kz-btn-outline:hover {
+  background: #E9ECF5 !important;
+  border-color: var(--kz-navy) !important;
+}
+.kz-header-actions .kz-btn-dark {
+  background: var(--kz-indigo) !important;
+  border-color: var(--kz-indigo) !important;
+  color: #FFFFFF !important;
+}
+.kz-header-actions .kz-btn-dark:hover { background: var(--kz-indigo-dark) !important; }
+
+/* Buttons */
+.kz-btn-dark,
+.kz-btn-primary {
+  background: var(--kz-navy) !important;
+  border-color: var(--kz-navy) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 6px 18px rgba(12, 21, 36, 0.16) !important;
+}
+.kz-btn-dark:hover,
+.kz-btn-primary:hover {
+  background: var(--kz-indigo) !important;
+  border-color: var(--kz-indigo) !important;
+  box-shadow: 0 10px 24px rgba(75, 69, 255, 0.28) !important;
+}
+.kz-btn-lime,
+.pm-btn-sand {
+  background: var(--kz-lime) !important;
+  border-color: var(--kz-lime) !important;
+  color: var(--kz-navy) !important;
+  font-weight: 800 !important;
+  box-shadow: 0 8px 22px rgba(220, 255, 85, 0.28) !important;
+}
+.kz-btn-lime:hover,
+.pm-btn-sand:hover {
+  background: var(--kz-lime-hover) !important;
+  border-color: var(--kz-lime-hover) !important;
+}
+
+/* 1. HERO — Deep Midnight Navy + Electric Indigo Glow + Volt Lime Accents */
+.kb-hero {
+  background:
+    radial-gradient(circle at 82% 20%, rgba(75, 69, 255, 0.42), transparent 44%),
+    radial-gradient(circle at 14% 88%, rgba(220, 255, 85, 0.14), transparent 36%),
+    linear-gradient(155deg, #070D17 0%, #0C1524 55%, #162244 100%) !important;
+}
+.kb-hero-top h1 span { color: var(--kz-lime) !important; }
+.kb-hkpi-ic {
+  background: rgba(220, 255, 85, 0.12) !important;
+  border-color: rgba(220, 255, 85, 0.42) !important;
+  color: var(--kz-lime) !important;
+}
+.kb-hero-banner {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F1F2FF 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+.kb-hero-banner.is-slide2 {
+  background: linear-gradient(135deg, #F6FFCF 0%, #FFFFFF 100%) !important;
+}
+.kb-hero-banner h2 { color: var(--kz-navy) !important; }
+.kb-hero-banner p { color: var(--kz-text-muted) !important; }
+.kb-slider-dots button.active { background: var(--kz-lime) !important; }
+
+.kb-glass-card {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+.kb-glass-card:hover {
+  background: rgba(75, 69, 255, 0.18) !important;
+  border-color: rgba(220, 255, 85, 0.65) !important;
+}
+.kb-glass-ic {
+  background: rgba(75, 69, 255, 0.26) !important;
+  color: var(--kz-lime) !important;
+}
+.kb-glass-pill {
+  background: var(--kz-lime) !important;
+  color: var(--kz-navy) !important;
+}
+.kb-glass-card:hover .kb-glass-btn {
+  background: var(--kz-lime) !important;
+  border-color: var(--kz-lime) !important;
+  color: var(--kz-navy) !important;
+}
+
+/* 2. PROMO BANNER — High-Contrast Indigo -> Navy Split */
+.kb-promo-card {
+  background: linear-gradient(135deg, #0C1524 0%, #1F2464 55%, #4B45FF 100%) !important;
+  box-shadow: 0 20px 44px rgba(12, 21, 36, 0.16) !important;
+}
+.kb-promo-copy .pm-eyebrow { color: var(--kz-lime) !important; }
+.kb-promo-copy li::before { color: var(--kz-lime) !important; }
+
+/* 3. PRODUCT GRID (4x2) */
+.kb-prod-card {
+  border: 1px solid rgba(12, 21, 36, 0.08) !important;
+  background: #FFFFFF !important;
+}
+.kb-prod-card:hover {
+  border-color: var(--kz-indigo) !important;
+  box-shadow: 0 16px 36px rgba(75, 69, 255, 0.12) !important;
+}
+.kb-prod-ic {
+  background: var(--kz-indigo-soft) !important;
+  color: var(--kz-indigo) !important;
+}
+.kb-prod-card:hover .kb-prod-ic {
+  background: var(--kz-indigo) !important;
+  color: var(--kz-lime) !important;
+  transition: all 0.2s ease;
+}
+.kb-prod-badge {
+  background: var(--kz-lime) !important;
+  color: var(--kz-navy) !important;
+}
+.kb-prod-badge.is-purple {
+  background: var(--kz-indigo) !important;
+  color: #FFFFFF !important;
+}
+
+/* 4. OFFER RIBBON */
+.kb-ribbon {
+  background: linear-gradient(90deg, #0C1524 0%, #4B45FF 100%) !important;
+}
+
+/* 5. WHY CHOOSE KREDZA (Ice Grey + Indigo/Lime Icon Tiles) */
+.kb-why-band { background: #F5F6FA !important; }
+.kb-why-card { border-color: rgba(12, 21, 36, 0.07) !important; }
+.kb-why-ic {
+  background: var(--kz-navy) !important;
+  color: var(--kz-lime) !important;
+}
+
+/* 6. ELIGIBILITY CARDS */
+.kb-elig-card {
+  background: #F5F6FA !important;
+  border-color: rgba(12, 21, 36, 0.07) !important;
+}
+.kb-elig-ic {
+  background: var(--kz-indigo-soft) !important;
+  color: var(--kz-indigo) !important;
+  box-shadow: none !important;
+}
+
+/* 7. INTERACTIVE PHONE STEPS BAND */
+.pm-steps-band { background: #F5F6FA !important; }
+.kz-phone-uploaded-screen {
+  background: radial-gradient(circle at 50% 0%, #4B45FF 0%, #141C3A 56%, #070D17 100%) !important;
+}
+.pm-steps-3col .kz-jstep-card.active {
+  border-color: var(--kz-indigo) !important;
+  box-shadow: 0 14px 32px rgba(75, 69, 255, 0.14) !important;
+}
+.pm-steps-3col .kz-jstep-card.active .kz-jstep-num {
+  background: var(--kz-indigo) !important;
+  color: var(--kz-lime) !important;
+}
+.pm-steps-3col .kz-jstep-card.active .kz-jstep-tag { color: var(--kz-indigo) !important; }
+.kz-phone-dots button.active { background: var(--kz-indigo) !important; }
+
+/* 8. FINANCIAL CALCULATORS DARK BAND */
+.kb-calc-band {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(75, 69, 255, 0.34), transparent 46%),
+    linear-gradient(160deg, #070D17 0%, #0C1524 60%, #162244 100%) !important;
+}
+.kb-calc-ic {
+  background: var(--kz-lime) !important;
+  color: var(--kz-navy) !important;
+}
+.kb-calc-card:hover {
+  border-color: var(--kz-lime) !important;
+  background: rgba(75, 69, 255, 0.18) !important;
+}
+
+/* 9. TESTIMONIALS BANNER */
+.kb-testi-banner {
+  background: var(--kz-indigo) !important;
+  color: #FFFFFF !important;
+}
+.kz-avatar {
+  background: var(--kz-navy) !important;
+  color: var(--kz-lime) !important;
+}
+
+/* 10. SPOTLIGHT TAGS */
+.pm-spot-tag {
+  background: var(--kz-indigo-soft) !important;
+  color: var(--kz-indigo) !important;
+}
+
+/* 11. FAQ LEFT VISUAL CARD */
+.kb-faq-left-card {
+  background: linear-gradient(155deg, #0C1524 0%, #4B45FF 100%) !important;
+}
+.kb-faq-qmarks {
+  background: rgba(220, 255, 85, 0.14) !important;
+  border-color: rgba(220, 255, 85, 0.45) !important;
+  color: var(--kz-lime) !important;
+}
+
+/* 12. 50+ LENDING PARTNERS BAND */
+.kb-banks-band {
+  background:
+    radial-gradient(circle at 85% 50%, rgba(75, 69, 255, 0.32), transparent 50%),
+    linear-gradient(155deg, #070D17 0%, #0C1524 100%) !important;
+}
+
+/* 13. PRICING / CHECKOUT / FOOTER */
+.kz-pricing-card {
+  background: linear-gradient(155deg, #0C1524 0%, #19224D 58%, #3A34C9 100%) !important;
+}
+.kz-pg-header { background: var(--kz-navy) !important; }
+.kz-pg-step.active .kz-pg-step-num {
+  background: var(--kz-indigo) !important;
+  color: #fff !important;
+  box-shadow: 0 0 0 4px var(--kz-indigo-soft) !important;
+}
+.kz-compare-bar { background: var(--kz-navy) !important; }
+.kz-footer { background: #070D17 !important; }
+.kz-footer ul a:hover { color: var(--kz-lime) !important; }
+.kz-footer-badges span { color: var(--kz-lime) !important; }
+.kz-top-strip { background: #070D17 !important; }
+.kz-top-strip a { color: var(--kz-lime) !important; }
+.kz-strip-dot { background: var(--kz-lime) !important; }
+
+/* Credit card pills & sub-nav active */
+.kz-um-tab.active, .kz-doc-tab.active, .kz-chip.active, .kz-unit-toggle button.active {
+  background: var(--kz-navy) !important;
+  border-color: var(--kz-navy) !important;
+  color: var(--kz-lime) !important;
+}
+.kz-subnav-links a.active { border-bottom-color: var(--kz-indigo) !important; color: var(--kz-navy) !important; }
+.kz-txt-indigo { color: var(--kz-indigo) !important; }
+.kz-pill-lime { background: var(--kz-lime) !important; color: var(--kz-navy) !important; border: none !important; }
+.kz-pill-indigo { background: var(--kz-indigo-soft) !important; color: var(--kz-indigo) !important; }
+
+/* Authentic Photo Framing Polish (Zero washed-out grey boxes!) */
+.kz-detail-visual {
+  background: #ECEEF3 !important;
+  border: 1px solid rgba(12, 21, 36, 0.08) !important;
+}
+.kz-detail-visual img,
+.kz-detail-visual.is-portrait-fit img,
+.kz-detail-visual.is-studio-fit img {
+  object-fit: cover !important;
+  object-position: center 25% !important;
+}
+.kz-detail-visual.is-portrait-fit img { object-position: center 18% !important; }
+.pm-spot-img img {
+  object-fit: cover !important;
+  object-position: center 22% !important;
+}
+.kb-hero-banner-img img {
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+.kb-promo-img img {
+  object-position: center center !important;
+}

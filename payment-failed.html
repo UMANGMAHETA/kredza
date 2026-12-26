@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Failed — Try Again | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+  <link rel="stylesheet" href="assets/css/flow.css" />
+</head>
+<body class="kz-flow-page">
+  <div id="flowHeaderMount"></div>
+  <main class="kz-flow-main" id="flowMain">
+    <div class="kz-flow-split is-centered">
+      <section class="kz-stage-card kz-center">
+        <div class="kz-result-icon is-failed">✕</div>
+        <span class="kz-pill kz-pill-red">Payment Failed</span>
+        <h1 style="margin:12px 0 8px;font-size:26px;color:#111318">Payment Couldn’t Go Through</h1>
+        <p id="failReasonText" style="margin:0 0 22px;color:#6B7280;font-size:14px">The transaction was interrupted. No money has been deducted.</p>
+
+        <div class="kz-receipt-box is-failed" id="failReceipt"></div>
+
+        <p style="font-size:13px;color:#6B7280;margin:0 0 20px">Your loan application and selected bank offer are safely saved.</p>
+
+        <div class="kz-result-actions">
+          <a href="payment-gateway.html" class="kz-btn kz-btn-dark kz-btn-lg">↻ Try Again (Open Payment Gateway)</a>
+          <a href="pricing.html" class="kz-btn kz-btn-outline">Review Plan</a>
+        </div>
+        <p id="failSupportText" class="kz-secure-note" style="margin-top:18px"></p>
+      </section>
+    </div>
+  </main>
+  <div id="flowFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/flow-pages.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => window.KredzaPages.initFailedPage());</script>
+</body>
+</html>

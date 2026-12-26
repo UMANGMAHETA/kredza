@@ -1,0 +1,712 @@
+/* ============================================================
+   KREDZA - Paymit-Inspired Fintech Theme Override
+   Palette extracted from uploaded reference theme:
+     Royal Purple (Primary): #523B8C
+     Violet Mid            : #6F56B0
+     Soft Lavender Wash    : #F4F0FA
+     Warm Champagne / Sand : #DEC3A2  (soft tile: #F6ECE0)
+     Deep Ink Heading      : #171326
+     Muted Body Copy       : #645E73
+   Loaded last on all customer pages for 100% cohesive branding
+   ============================================================ */
+
+:root {
+  --pm-purple: #523B8C;
+  --pm-purple-deep: #3E2B6E;
+  --pm-purple-mid: #6F56B0;
+  --pm-purple-soft: #EFEAF7;
+  --pm-lavender: #F6F3FC;
+  --pm-sand: #E2C7A4;
+  --pm-sand-hover: #D6B790;
+  --pm-sand-soft: #F7EFE4;
+  --pm-ink: #171326;
+  --pm-muted: #645E73;
+  --pm-border: rgba(82, 59, 140, 0.11);
+
+  /* Override base tokens so every subpage & flow adopts the theme automatically */
+  --kz-indigo: #523B8C;
+  --kz-indigo-dark: #3E2B6E;
+  --kz-indigo-soft: #EFEAF7;
+  --kz-lime: #E2C7A4;
+  --kz-lime-hover: #D6B790;
+  --kz-navy: #171326;
+  --kz-slate-dark: #523B8C;
+  --kz-canvas: #FFFFFF;
+  --kz-surface: #FFFFFF;
+  --kz-surface-alt: #F6F3FC;
+  --kz-text: #171326;
+  --kz-text-muted: #645E73;
+}
+
+body {
+  background: #FFFFFF !important;
+  color: var(--pm-ink) !important;
+}
+
+/* ---------------- Top Strip & Header (Light Lavender Theme) ---------------- */
+.kz-top-strip {
+  background: var(--pm-purple-deep) !important;
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+.kz-top-strip a { color: var(--pm-sand) !important; }
+.kz-strip-dot { background: var(--pm-sand) !important; }
+
+.kz-header {
+  background: transparent;
+  padding: 12px 20px 6px;
+}
+.kz-header-inner {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 1px solid var(--pm-border) !important;
+  box-shadow: 0 6px 24px rgba(82, 59, 140, 0.06) !important;
+}
+.kz-nav-link { color: var(--pm-ink) !important; }
+.kz-nav-link:hover, .kz-nav-link.active {
+  background: var(--pm-purple-soft) !important;
+  color: var(--pm-purple) !important;
+}
+
+/* Header Dual Pills matching Reference: Sand + Deep Purple */
+.kz-header-actions .kz-btn-outline {
+  background: var(--pm-sand) !important;
+  border-color: var(--pm-sand) !important;
+  color: var(--pm-ink) !important;
+  font-weight: 700 !important;
+}
+.kz-header-actions .kz-btn-outline:hover { background: var(--pm-sand-hover) !important; }
+.kz-header-actions .kz-btn-dark {
+  background: var(--pm-purple) !important;
+  border-color: var(--pm-purple) !important;
+  color: #fff !important;
+}
+.kz-header-actions .kz-btn-dark:hover { background: var(--pm-purple-deep) !important; }
+
+/* Global Button Theming */
+.kz-btn-dark,
+.kz-btn-primary {
+  background: var(--pm-purple) !important;
+  border-color: var(--pm-purple) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 8px 20px rgba(82, 59, 140, 0.2) !important;
+}
+.kz-btn-dark:hover,
+.kz-btn-primary:hover {
+  background: var(--pm-purple-deep) !important;
+  box-shadow: 0 10px 24px rgba(82, 59, 140, 0.28) !important;
+}
+.kz-btn-lime,
+.pm-btn-sand {
+  background: var(--pm-sand) !important;
+  border-color: var(--pm-sand) !important;
+  color: var(--pm-ink) !important;
+  font-weight: 700 !important;
+  box-shadow: 0 6px 18px rgba(226, 199, 164, 0.35) !important;
+}
+.kz-btn-lime:hover,
+.pm-btn-sand:hover { background: var(--pm-sand-hover) !important; }
+
+.pm-eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--pm-purple-mid);
+  margin-bottom: 10px;
+}
+
+/* ============================================================
+   BAND 1: LAVENDER-WASH EDITORIAL HERO (Matches Reference Top!)
+   ============================================================ */
+.pm-hero {
+  background:
+    radial-gradient(circle at 18% 28%, rgba(167, 139, 250, 0.22), transparent 45%),
+    radial-gradient(circle at 82% 20%, rgba(226, 199, 164, 0.20), transparent 40%),
+    linear-gradient(180deg, #F3EEFB 0%, #FAF8FE 68%, #FFFFFF 100%);
+  padding: 46px 0 64px;
+  overflow: hidden;
+}
+.pm-hero-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 44px;
+}
+.pm-hero-head h1 {
+  margin: 0;
+  font-size: clamp(36px, 4.8vw, 58px);
+  line-height: 1.07;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  color: var(--pm-ink);
+}
+.pm-hero-head h1 span { color: var(--pm-purple); }
+
+.pm-hero-stage {
+  display: grid;
+  grid-template-columns: 270px 1fr 295px;
+  gap: 28px;
+  align-items: center;
+}
+
+/* Left Floating Activities Card */
+.pm-activity-card {
+  background: #FFFFFF;
+  border: 1px solid var(--pm-border);
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 18px 46px rgba(82, 59, 140, 0.08);
+}
+.pm-activity-card h3 {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--pm-ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.pm-activity-card h3 span {
+  font-size: 10.5px;
+  color: #15803D;
+  background: #F0FDF4;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+.pm-act-list { display: grid; gap: 11px; }
+.pm-act-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 12px;
+  background: #FAF8FE;
+}
+.pm-act-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--pm-sand-soft);
+  color: var(--pm-purple);
+  font-size: 11px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.pm-act-info { min-width: 0; flex: 1; }
+.pm-act-info strong { display: block; font-size: 12px; color: var(--pm-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pm-act-info small { display: block; font-size: 10.5px; color: var(--pm-muted); }
+.pm-act-amt { font-size: 11.5px; font-weight: 700; color: var(--pm-purple); white-space: nowrap; }
+
+/* Center Dual Overlapping Phone Mockups */
+.pm-dual-phones {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 430px;
+}
+.pm-phone-wrap {
+  position: relative;
+  width: 214px;
+  aspect-ratio: 507 / 1024;
+  filter: drop-shadow(0 28px 46px rgba(62, 43, 110, 0.2));
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pm-phone-wrap.is-left {
+  transform: rotate(7deg) translate(22px, -18px);
+  z-index: 1;
+}
+.pm-phone-wrap.is-right {
+  transform: rotate(-6deg) translate(-22px, 24px);
+  z-index: 2;
+}
+.pm-dual-phones:hover .pm-phone-wrap.is-left { transform: rotate(4deg) translate(16px, -24px); }
+.pm-dual-phones:hover .pm-phone-wrap.is-right { transform: rotate(-3deg) translate(-16px, 18px); }
+
+.pm-phone-screen {
+  position: absolute;
+  top: 1.46%;
+  bottom: 1.46%;
+  left: 5.33%;
+  right: 5.13%;
+  z-index: 2;
+  border-radius: 26px;
+  overflow: hidden;
+  padding: 16px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.pm-phone-screen.is-light {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4F0FA 100%);
+  color: var(--pm-ink);
+}
+.pm-phone-screen.is-dark {
+  background: linear-gradient(160deg, #7B61C4 0%, #523B8C 52%, #291B4C 100%);
+  color: #FFFFFF;
+}
+.pm-p-notch { width: 46px; height: 11px; border-radius: 999px; background: #141222; margin: 0 auto 10px; }
+.pm-p-brand { font-size: 9.5px; font-weight: 800; letter-spacing: 0.06em; opacity: 0.72; text-align: center; }
+.pm-p-kpi { text-align: center; margin: 10px 0 8px; }
+.pm-p-kpi span { display: block; font-size: 9px; opacity: 0.68; }
+.pm-p-kpi strong { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.pm-p-mini-card {
+  border-radius: 12px;
+  padding: 9px 10px;
+  font-size: 10px;
+  display: grid;
+  gap: 3px;
+}
+.is-light .pm-p-mini-card { background: #FFFFFF; border: 1px solid rgba(82, 59, 140, 0.12); color: var(--pm-ink); }
+.is-dark .pm-p-mini-card { background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.2); color: #fff; }
+.pm-p-pill-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pm-p-pill-btn {
+  padding: 7px 6px;
+  border-radius: 10px;
+  font-size: 9px;
+  font-weight: 700;
+  text-align: center;
+}
+.is-light .pm-p-pill-btn { background: var(--pm-purple); color: #fff; }
+.is-light .pm-p-pill-btn.alt { background: var(--pm-sand-soft); color: var(--pm-ink); }
+.is-dark .pm-p-pill-btn { background: var(--pm-sand); color: var(--pm-ink); }
+.pm-p-bank-card {
+  border-radius: 12px;
+  padding: 12px 10px;
+  background: linear-gradient(135deg, #F6ECE0 0%, #D9C4F5 100%);
+  color: var(--pm-ink);
+}
+.pm-p-bank-card small { display: block; font-size: 8.5px; font-weight: 700; opacity: 0.72; }
+.pm-p-bank-card strong { display: block; font-size: 13px; margin: 4px 0 2px; }
+
+/* Right Hero Copy + Quick Start + Rating Stack */
+.pm-hero-right h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--pm-ink);
+  line-height: 1.25;
+}
+.pm-hero-right > p {
+  margin: 0 0 16px;
+  font-size: 13.5px;
+  color: var(--pm-muted);
+  line-height: 1.55;
+}
+.pm-quick-box {
+  background: #FFFFFF;
+  border: 1px solid var(--pm-border);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 12px 32px rgba(82, 59, 140, 0.08);
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.pm-quick-box .kz-qs-select,
+.pm-quick-box .kz-qs-input {
+  height: 42px;
+  width: 100%;
+  border-color: var(--pm-border);
+  background: #FAF8FE;
+}
+.pm-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pm-rating-score {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--pm-ink);
+  line-height: 1;
+}
+.pm-rating-meta { font-size: 11px; color: var(--pm-muted); line-height: 1.3; }
+.pm-rating-stars { color: #EAB308; font-size: 12px; letter-spacing: 1px; }
+.pm-avatars { display: flex; margin-top: 8px; }
+.pm-avatars span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  background: var(--pm-purple);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  margin-left: -8px;
+}
+.pm-avatars span:first-child { margin-left: 0; background: #6F56B0; }
+.pm-avatars span:nth-child(2) { background: var(--pm-sand); color: var(--pm-ink); }
+.pm-avatars span:nth-child(3) { background: #3E2B6E; }
+.pm-avatars span:nth-child(4) { background: #8B73C7; }
+
+/* ============================================================
+   BAND 2: PARTNERS & INTEGRATIONS (2-Row Clean Wordmark Grid)
+   ============================================================ */
+.pm-partners-band { padding: 54px 0; background: #FFFFFF; border-bottom: 1px solid var(--pm-border); }
+.pm-partners-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px 24px;
+  align-items: center;
+  margin-top: 22px;
+}
+.pm-partner-logo {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #8E899B;
+  padding: 10px 8px;
+  transition: color 0.18s ease;
+}
+.pm-partner-logo:hover { color: var(--pm-purple); }
+
+/* ============================================================
+   BAND 3: ABOUT / BUILDING THE FUTURE (Split + Purple Square Phone)
+   ============================================================ */
+.pm-about-band { padding: 78px 0; background: #FAF8FE; }
+.pm-about-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 48px;
+  align-items: center;
+}
+.pm-about-grid h2 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 3.2vw, 40px);
+  line-height: 1.14;
+  letter-spacing: -0.03em;
+  color: var(--pm-ink);
+}
+.pm-about-grid > div > p {
+  margin: 0 0 26px;
+  font-size: 15px;
+  color: var(--pm-muted);
+  max-width: 520px;
+}
+.pm-feature-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.pm-mini-feature {
+  background: #FFFFFF;
+  border: 1px solid var(--pm-border);
+  border-radius: 18px;
+  padding: 20px;
+  position: relative;
+  box-shadow: 0 8px 26px rgba(82, 59, 140, 0.05);
+}
+.pm-mini-feature-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.pm-mini-feature h4 { margin: 0; font-size: 15px; font-weight: 700; color: var(--pm-ink); }
+.pm-circle-ic {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--pm-purple);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.pm-mini-feature p { margin: 0; font-size: 12.5px; color: var(--pm-muted); line-height: 1.5; }
+
+.pm-about-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 410px;
+}
+.pm-purple-backdrop {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 36px;
+  background: linear-gradient(145deg, #8B72CE 0%, #523B8C 100%);
+  box-shadow: 0 28px 60px rgba(82, 59, 140, 0.25);
+}
+.pm-about-phone {
+  position: relative;
+  z-index: 2;
+  width: 215px;
+  transform: rotate(9deg);
+  aspect-ratio: 507 / 1024;
+  filter: drop-shadow(0 28px 44px rgba(23, 19, 38, 0.28));
+}
+
+/* ============================================================
+   BAND 4: 3-CARD BENTO TRUST SHOWCASE (Sand / Purple / Photo)
+   ============================================================ */
+.pm-bento3-band { padding: 78px 0; background: #FFFFFF; }
+.pm-bento3-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.9fr 1.05fr;
+  gap: 20px;
+  align-items: stretch;
+}
+.pm-b3-card {
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 350px;
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+.pm-b3-card:hover { transform: translateY(-4px); box-shadow: 0 20px 46px rgba(82, 59, 140, 0.14); }
+.pm-b3-sand { background: linear-gradient(160deg, #E7D2B7 0%, #CFAF87 100%); color: var(--pm-ink); }
+.pm-b3-purple { background: linear-gradient(160deg, #7A60BD 0%, #523B8C 100%); color: #FFFFFF; }
+.pm-b3-light { background: #F4F1FA; color: var(--pm-ink); border: 1px solid var(--pm-border); }
+.pm-b3-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.pm-b3-head h3 { margin: 0; font-size: 20px; font-weight: 700; line-height: 1.25; }
+.pm-b3-arrow {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: #FFFFFF; color: var(--pm-purple);
+  display: grid; place-items: center; flex-shrink: 0;
+  font-size: 16px; font-weight: 700;
+}
+.pm-b3-stat-num { font-size: 46px; font-weight: 800; letter-spacing: -0.04em; text-align: right; line-height: 1; }
+.pm-b3-stat-body h4 { margin: 0 0 8px; font-size: 19px; font-weight: 700; }
+.pm-b3-stat-body p { margin: 0; font-size: 13px; opacity: 0.85; line-height: 1.5; }
+.pm-b3-photo {
+  margin: 18px -26px -26px;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+  background: #E8EAEE;
+}
+.pm-b3-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block; }
+.pm-b3-sand .pm-b3-photo img { object-position: 70% 56%; }
+
+/* ============================================================
+   BAND 5: FULL-BLEED ROYAL PURPLE ("Convenience at Your Fingertips")
+   ============================================================ */
+.pm-purple-band {
+  background: linear-gradient(155deg, #523B8C 0%, #3E2B6E 100%);
+  color: #FFFFFF;
+  padding: 76px 0;
+}
+.pm-purple-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: end;
+  margin-bottom: 36px;
+}
+.pm-purple-head h2 { margin: 6px 0 0; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.12; letter-spacing: -0.03em; color: #FFFFFF; }
+.pm-purple-head p { margin: 0 0 16px; font-size: 14.5px; color: rgba(255, 255, 255, 0.78); }
+
+.pm-white-cards-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.pm-white-card {
+  background: #FFFFFF;
+  color: var(--pm-ink);
+  border-radius: 20px;
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 218px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+.pm-white-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(0, 0, 0, 0.22); }
+.pm-sand-icon {
+  width: 48px; height: 48px; border-radius: 14px;
+  background: var(--pm-sand-soft);
+  color: var(--pm-purple);
+  display: grid; place-items: center;
+  margin-bottom: 18px;
+}
+.pm-white-card h3 { margin: 0 0 6px; font-size: 17px; font-weight: 700; color: var(--pm-ink); }
+.pm-white-card p { margin: 0 0 14px; font-size: 13px; color: var(--pm-muted); line-height: 1.5; }
+.pm-white-card-link { font-size: 12.5px; font-weight: 700; color: var(--pm-purple); }
+
+/* ============================================================
+   BAND 6: 3-COL INTERACTIVE STEP SHOWCASE + 4-COL KPI STRIP
+   (Uploaded phone-frame.png centered between Step 01-02 & 03-04!)
+   ============================================================ */
+.pm-steps-band { background: #F6F3FC; padding: 78px 0 64px; }
+.pm-steps-3col {
+  display: grid;
+  grid-template-columns: 1fr 276px 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 48px;
+}
+.pm-side-steps { display: grid; gap: 18px; }
+.pm-steps-3col .kz-jstep-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--pm-border);
+  grid-template-columns: 42px 1fr;
+  padding: 20px;
+}
+.pm-steps-3col .kz-jstep-card.active {
+  border-color: var(--pm-purple) !important;
+  box-shadow: 0 14px 32px rgba(82, 59, 140, 0.14) !important;
+}
+.pm-steps-3col .kz-jstep-card.active .kz-jstep-num { background: var(--pm-purple) !important; color: #fff !important; }
+.pm-steps-3col .kz-jstep-card.active .kz-jstep-tag { color: var(--pm-purple) !important; }
+.pm-steps-3col .kz-jstep-arrow { display: none; }
+
+.pm-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #FFFFFF;
+  border: 1px solid var(--pm-border);
+  border-radius: 22px;
+  padding: 24px 16px;
+}
+.pm-kpi-strip .kz-stat-cell:not(:last-child) { border-right: 1px solid var(--pm-border); }
+.pm-kpi-strip .kz-stat-num { color: var(--pm-purple) !important; font-size: 36px !important; }
+
+/* ============================================================
+   BAND 8: DARK PURPLE PARTNER HIGHLIGHT CARD
+   ============================================================ */
+.pm-partner-showcase {
+  background: linear-gradient(145deg, #4B3682 0%, #31215B 100%);
+  border-radius: 28px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: center;
+  color: #FFFFFF;
+}
+.pm-partner-img-card {
+  border-radius: 20px;
+  overflow: hidden;
+  height: 290px;
+  position: relative;
+}
+.pm-partner-img-card img { width: 100%; height: 100%; object-fit: cover; object-position: 75% 18%; }
+.pm-partner-glass {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  background: rgba(82, 59, 140, 0.92);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border-radius: 14px;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.pm-partner-glass strong { display: block; font-size: 20px; color: var(--pm-sand); }
+.pm-partner-glass span { font-size: 11px; opacity: 0.88; }
+.pm-partner-showcase h2 { margin: 8px 0 12px; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; }
+.pm-partner-showcase p { margin: 0 0 22px; font-size: 14.5px; color: rgba(255, 255, 255, 0.78); }
+
+/* ============================================================
+   BAND 9: 2x2 TESTIMONIAL GRID
+   ============================================================ */
+.pm-testi-2x2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.pm-testi-2x2 .kz-testi-card { border-color: var(--pm-border); box-shadow: 0 6px 22px rgba(82, 59, 140, 0.04); }
+
+/* ============================================================
+   BAND 10: 3-COL PRODUCT SPOTLIGHT CARDS
+   ============================================================ */
+.pm-spotlight-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.pm-spot-card {
+  background: #FFFFFF;
+  border: 1px solid var(--pm-border);
+  border-radius: 22px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+.pm-spot-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(82, 59, 140, 0.1); }
+.pm-spot-img { height: 196px; overflow: hidden; background: #F4F1FA; }
+.pm-spot-img img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
+.pm-spot-body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.pm-spot-tag {
+  display: inline-block; width: fit-content;
+  padding: 4px 10px; border-radius: 999px;
+  background: var(--pm-sand-soft); color: var(--pm-purple);
+  font-size: 11px; font-weight: 700;
+}
+.pm-spot-body h3 { margin: 0; font-size: 18px; color: var(--pm-ink); }
+.pm-spot-body p { margin: 0 0 8px; font-size: 13px; color: var(--pm-muted); flex: 1; }
+
+/* ============================================================
+   BAND 12: ROUNDED PURPLE BOTTOM CTA BANNER
+   ============================================================ */
+.pm-bottom-cta {
+  background: linear-gradient(135deg, #5B419B 0%, #3E2B6E 100%);
+  border-radius: 26px;
+  padding: 36px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  color: #FFFFFF;
+}
+.pm-bottom-cta h2 { margin: 0 0 6px; font-size: clamp(24px, 2.8vw, 32px); }
+.pm-bottom-cta p { margin: 0; font-size: 14px; color: rgba(255, 255, 255, 0.8); }
+
+/* ============================================================
+   BAND 13: CLEAN LIGHT FOOTER (Matches Reference!)
+   ============================================================ */
+.kz-footer {
+  background: #FAF8FE !important;
+  color: var(--pm-ink) !important;
+  border-top: 1px solid var(--pm-border) !important;
+  margin-top: 24px !important;
+}
+.kz-footer-logo-wrap { background: transparent !important; padding: 0 !important; }
+.kz-footer-brand p { color: var(--pm-muted) !important; }
+.kz-footer-contact { color: var(--pm-ink) !important; }
+.kz-footer h4 { color: var(--pm-ink) !important; font-weight: 700 !important; }
+.kz-footer ul a { color: var(--pm-muted) !important; }
+.kz-footer ul a:hover { color: var(--pm-purple) !important; }
+.kz-footer-top { border-bottom-color: var(--pm-border) !important; }
+.kz-footer-bottom p { color: var(--pm-muted) !important; }
+.kz-footer-badges span {
+  background: #FFFFFF !important;
+  color: var(--pm-purple) !important;
+  border-color: var(--pm-border) !important;
+}
+
+/* Pricing & Flow Cards adopt Paymit Royal Purple + Sand */
+.kz-pricing-card { background: linear-gradient(155deg, #523B8C 0%, #362463 100%) !important; }
+.kz-pg-header { background: #3E2B6E !important; }
+.kz-pg-step.active .kz-pg-step-num { background: #523B8C !important; box-shadow: 0 0 0 4px #EFEAF7 !important; }
+.kz-compare-bar { background: #3E2B6E !important; }
+
+/* Responsive Rules */
+@media (max-width: 1120px) {
+  .pm-hero-stage { grid-template-columns: 1fr; gap: 32px; }
+  .pm-activity-card { max-width: 440px; margin: 0 auto; width: 100%; }
+  .pm-hero-right { max-width: 460px; margin: 0 auto; width: 100%; text-align: center; }
+  .pm-rating-row, .pm-avatars { justify-content: center; }
+  .pm-about-grid, .pm-partner-showcase { grid-template-columns: 1fr; }
+  .pm-bento3-grid, .pm-spotlight-3 { grid-template-columns: 1fr; }
+  .pm-white-cards-4 { grid-template-columns: repeat(2, 1fr); }
+  .pm-steps-3col { grid-template-columns: 1fr; }
+  .pm-partners-grid { grid-template-columns: repeat(2, 1fr); }
+  .pm-kpi-strip { grid-template-columns: repeat(2, 1fr); row-gap: 16px; }
+  .pm-kpi-strip .kz-stat-cell:nth-child(2) { border-right: none; }
+  .pm-purple-head { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .pm-hero { padding: 28px 0 44px; }
+  .pm-dual-phones { min-height: 330px; }
+  .pm-phone-wrap { width: 162px; }
+  .pm-phone-wrap.is-left { transform: rotate(6deg) translate(16px, -12px); }
+  .pm-phone-wrap.is-right { transform: rotate(-5deg) translate(-16px, 16px); }
+  .pm-feature-pair, .pm-white-cards-4, .pm-testi-2x2, .pm-kpi-strip { grid-template-columns: 1fr; }
+  .pm-kpi-strip .kz-stat-cell { border-right: none !important; border-bottom: 1px solid var(--pm-border); padding: 14px 0; }
+  .pm-kpi-strip .kz-stat-cell:last-child { border-bottom: none; }
+  .pm-partner-showcase { padding: 26px 20px; }
+  .pm-bottom-cta { flex-direction: column; align-items: flex-start; padding: 28px 24px; }
+  .pm-purple-backdrop { width: 250px; height: 250px; }
+}

@@ -1,0 +1,266 @@
+/* ============================================================
+   KREDZA - Dedicated Multi-Page Flow Styles (Trusted Fintech Checkout)
+   Used by: apply-details, apply-otp, apply-profile, bank-offers,
+            pricing, payment-gateway, payment-success, payment-failed
+   ============================================================ */
+
+body.kz-flow-page {
+  background: #EFEFEF;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Distraction-Free Checkout Header */
+.kz-flow-topbar {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.kz-flow-topbar-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.kz-flow-topbar-logo { height: 28px; width: auto; }
+.kz-flow-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #4B5563;
+}
+.kz-secure-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #F0FDF4;
+  color: #15803D;
+  border: 1px solid #BBF7D0;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+/* Horizontal Progress Bar */
+.kz-progress-shell {
+  background: #FFFFFF;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  padding: 14px 0;
+}
+.kz-progress-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.kz-pg-steps {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+.kz-pg-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #9CA3AF;
+  white-space: nowrap;
+}
+.kz-pg-step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #F3F4F6;
+  color: #6B7280;
+  font-size: 11px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.kz-pg-step.active { color: #111318; }
+.kz-pg-step.active .kz-pg-step-num { background: #4B45FF; color: #fff; box-shadow: 0 0 0 4px #EEECFF; }
+.kz-pg-step.done { color: #15803D; }
+.kz-pg-step.done .kz-pg-step-num { background: #15803D; color: #fff; }
+
+/* Main Split Workspace */
+.kz-flow-main {
+  flex: 1;
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 36px 24px 60px;
+}
+.kz-flow-split {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.kz-flow-split.is-wide { grid-template-columns: 1fr; }
+.kz-flow-split.is-centered { max-width: 600px; margin: 0 auto; grid-template-columns: 1fr; }
+
+/* Left Trust & Live Summary Rail */
+.kz-trust-rail {
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.035);
+  position: sticky;
+  top: 88px;
+}
+.kz-trust-rail-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #F1EEFF;
+  color: #4B45FF;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.kz-trust-rail h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111318;
+}
+.kz-trust-rail > p {
+  margin: 0 0 20px;
+  font-size: 13px;
+  color: #6B7280;
+  line-height: 1.5;
+}
+.kz-rail-summary {
+  background: #F7F7FA;
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 11px;
+  margin-bottom: 20px;
+}
+.kz-rail-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+}
+.kz-rail-summary-row span { color: #6B7280; }
+.kz-rail-summary-row strong { color: #111318; font-weight: 600; text-align: right; }
+
+.kz-rail-points {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.kz-rail-points li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 12.5px;
+  color: #374151;
+}
+.kz-rail-points li svg { flex-shrink: 0; color: #15803D; margin-top: 2px; }
+.kz-rail-rating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+  font-size: 12px;
+  color: #6B7280;
+}
+.kz-rail-rating strong { color: #111318; }
+
+/* Right Main White Form Surface */
+.kz-stage-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 26px;
+  padding: 36px 38px;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.04);
+}
+.kz-stage-head {
+  margin-bottom: 26px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+.kz-stage-head .kz-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4B45FF;
+  margin-bottom: 12px;
+}
+.kz-stage-head h1 {
+  margin: 0 0 6px;
+  font-size: clamp(24px, 2.6vw, 30px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #111318;
+}
+.kz-stage-head p {
+  margin: 0;
+  font-size: 14px;
+  color: #6B7280;
+}
+
+.kz-consent-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12px;
+  color: #6B7280;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.kz-consent-row input { width: 16px; height: 16px; margin-top: 2px; accent-color: #111318; flex-shrink: 0; }
+
+.kz-flow-foot {
+  text-align: center;
+  padding: 18px 24px 28px;
+  font-size: 12px;
+  color: #6B7280;
+}
+
+/* Error / Empty guard card */
+.kz-guard-card {
+  max-width: 520px;
+  margin: 40px auto;
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 24px;
+  padding: 40px 32px;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .kz-flow-split { grid-template-columns: 1fr; }
+  .kz-stage-card { order: 1; padding: 26px 22px; }
+  #flowTrustRail { order: 2; }
+  .kz-trust-rail { position: static; }
+  .kz-pg-steps { grid-template-columns: repeat(3, 1fr); row-gap: 10px; }
+  .kz-flow-topbar-right .kz-help-phone { display: none; }
+}
+@media (max-width: 600px) {
+  .kz-flow-main { padding: 22px 16px 40px; }
+  .kz-pg-step span { display: none; }
+}

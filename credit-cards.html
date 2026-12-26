@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Credit Cards — Compare by Bank &amp; Type | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+</head>
+<body data-page="cards">
+  <div id="kzHeaderMount"></div>
+
+  <main>
+    <section class="kz-detail-hero" style="padding-bottom:24px">
+      <div class="kz-container">
+        <div class="kz-section-head" style="margin-bottom:28px">
+          <span class="kz-pill kz-pill-indigo" style="margin-bottom:10px">Direct Bank Apply Links</span>
+          <h1 style="margin:6px 0 10px;font-size:clamp(30px,4vw,46px)">Find Your Perfect <span class="kz-txt-indigo">Credit Card</span></h1>
+          <p>Filter by bank or card category — Cashback, Lifetime Free, Travel, Fuel, Rewards &amp; Business — and apply directly on the official bank link.</p>
+        </div>
+
+        <div class="kz-cards-toolbar">
+          <div class="kz-cards-filter-row">
+            <input type="search" id="kzFilterSearch" class="kz-input" placeholder="Search card, bank, or cashback..." />
+            <select id="kzFilterBank" class="kz-input" aria-label="Filter by Bank">
+              <option value="All">All Banks</option>
+            </select>
+            <span class="kz-cards-count" id="kzCardsCount">Loading cards...</span>
+          </div>
+          <div class="kz-chips-row" id="kzCategoryChips" role="group" aria-label="Filter by card category"></div>
+        </div>
+
+        <div class="kz-cards-grid" id="kzCardsGrid"></div>
+
+        <div style="margin-top:44px">
+          <div class="kz-section-head" style="margin-bottom:20px">
+            <span class="kz-eyebrow">Quick Bank Filter</span>
+            <h2>Explore Credit Cards by Bank</h2>
+          </div>
+          <div class="kz-city-grid" id="kzBankChips" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kz-section" style="padding-top:16px">
+      <div class="kz-container">
+        <a href="admin.html" class="kz-partner-banner" style="min-height:126px">
+          <div class="kz-partner-banner-copy">
+            <span class="kz-eyebrow" style="margin-bottom:4px">Admin Console</span>
+            <h3>Manage Credit Card Direct Links</h3>
+            <p style="margin-bottom:0">Add, edit, pause, or update any bank's apply link instantaneously from your Kredza Admin Panel.</p>
+          </div>
+          <span class="kz-btn kz-btn-dark kz-btn-sm">Open Admin Panel</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div id="kzFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/urban-widgets.js"></script>
+  <script src="assets/js/credit-cards.js"></script>
+</body>
+</html>

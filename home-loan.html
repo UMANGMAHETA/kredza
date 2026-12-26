@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Loan — Interest Rates, Tax Benefits &amp; Eligibility | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+</head>
+<body data-page="homeloan">
+  <div id="kzHeaderMount"></div>
+
+  <main>
+    <section class="kz-detail-hero">
+      <div class="kz-container kz-detail-hero-grid">
+        <div>
+          <nav class="kz-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><strong>Home Loan</strong></nav>
+          <span class="kz-pill kz-pill-indigo">Home Loan &bull; Expert Advisory</span>
+          <h1>Move into your dream home at <span class="kz-txt-indigo">8.35% p.a.*</span></h1>
+          <p class="kz-detail-lead">Compare housing loan spreads from SBI, HDFC, ICICI, Axis, Kotak &amp; Bajaj Housing Finance with complete legal &amp; technical coordination.</p>
+          <div class="kz-hero-chips">
+            <span class="kz-hero-chip">Up to 90% Property Value</span>
+            <span class="kz-hero-chip">Tenure up to 30 Years</span>
+            <span class="kz-hero-chip">Nil Foreclosure (Floating)*</span>
+          </div>
+          <div class="kz-detail-visual is-studio-fit"><img src="assets/img/home-loan.jpg" alt="Home Loan" /></div>
+        </div>
+
+        <div class="kz-lead-card">
+          <span class="kz-pill kz-pill-lime" style="margin-bottom:10px">Free Expert Callback</span>
+          <h3>Unlock Best Home Loan Offers</h3>
+          <p class="kz-card-sub">Share your requirement and our Home Loan desk will reach out within 30 minutes.</p>
+          <form id="kzLeadForm" class="kz-form-grid" novalidate>
+            <div class="kz-field kz-col-2"><label>Full Name *</label><input type="text" name="name" class="kz-input" placeholder="e.g. Karan Verma" required /></div>
+            <div class="kz-field"><label>Mobile Number *</label><div class="kz-input-prefix"><span>+91</span><input type="tel" name="mobile" maxlength="10" placeholder="10-digit mobile" required /></div></div>
+            <div class="kz-field"><label>Loan Amount (₹) *</label><div class="kz-input-prefix"><span>₹</span><input type="number" name="amount" value="4000000" min="500000" step="100000" required /></div></div>
+            <div class="kz-field kz-col-2"><label>Email ID</label><input type="email" name="email" class="kz-input" placeholder="you@example.com" /></div>
+            <div class="kz-field"><label>Pincode</label><input type="tel" name="pincode" class="kz-input" maxlength="6" placeholder="e.g. 380054" /><small class="kz-field-hint kz-pin-status">Auto-fills City &amp; State</small></div>
+            <div class="kz-field"><label>Property Type</label><select name="extra" class="kz-input"><option>New Flat / Ready to Move</option><option>Under-Construction Property</option><option>Resale House / Apartment</option><option>Plot Purchase + Construction</option></select></div>
+            <div class="kz-field"><label>City</label><input type="text" name="city" class="kz-input" placeholder="City" /></div>
+            <div class="kz-field"><label>State</label><input type="text" name="state" class="kz-input" placeholder="State" /></div>
+            <div class="kz-col-2"><button type="submit" class="kz-btn kz-btn-dark kz-btn-lg kz-btn-block">Request Free Home Loan Quote →</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <nav class="kz-subnav">
+      <div class="kz-container kz-subnav-inner">
+        <div class="kz-subnav-links">
+          <a href="#glance" class="active">At a Glance</a>
+          <a href="#bank-rates">Bank Rates</a>
+          <a href="#emi">EMI &amp; Schedule</a>
+          <a href="#fees">Fees &amp; Charges</a>
+          <a href="#tax">Tax Benefits</a>
+          <a href="#eligibility">Eligibility</a>
+          <a href="#documents">Documents</a>
+        </div>
+        <a href="#kzLeadForm" class="kz-btn kz-btn-dark kz-btn-sm">Get Quote</a>
+      </div>
+    </nav>
+
+    <section class="kz-section" id="glance">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Home Loan at a Glance</h2></div>
+        <div class="kz-glance-grid">
+          <div class="kz-glance-item"><span>Starting Rate</span><strong>8.35% p.a.* (Repo-linked)</strong></div>
+          <div class="kz-glance-item"><span>Max LTV Ratio</span><strong>Up to 90% (below ₹30L)</strong></div>
+          <div class="kz-glance-item"><span>Max Tenure</span><strong>Up to 30 Years</strong></div>
+          <div class="kz-glance-item"><span>Prepayment Fee</span><strong>Nil on Floating Rate*</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kz-section" id="bank-rates" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Home Loan Interest Rates by Bank &amp; HFC</h2></div>
+        <div id="kzDetailBankTable"></div>
+      </div>
+    </section>
+
+    <section class="kz-section" id="emi" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Home Loan EMI Calculator &amp; Payment Schedule</h2></div>
+        <div id="kzDetailEmi"></div>
+      </div>
+    </section>
+
+    <section class="kz-section" id="fees" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Home Loan Fees &amp; Charges</h2></div>
+        <table class="kz-spec-table">
+          <thead><tr><th>Fee Type</th><th>Standard Lender Charges</th></tr></thead>
+          <tbody>
+            <tr><td>Processing Fees</td><td>0.25% – 0.50% of loan amount (or flat ₹3,000–₹10,000 + GST)</td></tr>
+            <tr><td>Application / Login Fee</td><td>₹2,500 – ₹5,000 + GST (adjusted against processing fee)</td></tr>
+            <tr><td>Prepayment / Foreclosure</td><td>Nil for individual floating-rate home loans (RBI guideline)</td></tr>
+            <tr><td>Partial Prepayment</td><td>Nil on floating rate; 2%–3% on fixed rate loans</td></tr>
+            <tr><td>Conversion / Switch Fee</td><td>0.50% of outstanding principal + GST</td></tr>
+            <tr><td>Repayment Mode Swap</td><td>₹500 per request</td></tr>
+            <tr><td>Legal &amp; Technical Valuation</td><td>Actuals (typically ₹3,000 – ₹7,500)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="kz-section" id="tax" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Home Loan Tax Benefits (Old Tax Regime)</h2></div>
+        <table class="kz-spec-table">
+          <thead><tr><th>Income Tax Section</th><th>Deduction Limit &amp; Details</th></tr></thead>
+          <tbody>
+            <tr><td>Section 24(b)</td><td>Up to ₹2,00,000 per year on Home Loan interest paid (self-occupied property)</td></tr>
+            <tr><td>Section 80C</td><td>Up to ₹1,50,000 per year on principal repayment, stamp duty &amp; registration</td></tr>
+            <tr><td>Section 80EE / 80EEA</td><td>Additional interest deduction for eligible first-time affordable home buyers</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="kz-section" id="eligibility" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Eligibility Criteria</h2></div>
+        <table class="kz-spec-table">
+          <thead><tr><th>Criteria</th><th>Requirement</th></tr></thead>
+          <tbody>
+            <tr><td>Age</td><td>21 to 65 years (up to 70 for self-employed)</td></tr>
+            <tr><td>Income</td><td>Min. ₹25,000/month net income (co-applicant income clubbing allowed)</td></tr>
+            <tr><td>CIBIL Score</td><td>700+ preferred for best repo-linked spreads</td></tr>
+            <tr><td>Property</td><td>RERA-approved / clear marketable title within bank limits</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="kz-section" id="documents" style="padding-top:0">
+      <div class="kz-container">
+        <div class="kz-section-head"><h2>Documents Required</h2></div>
+        <div class="kz-doc-switcher">
+          <div class="kz-doc-tabs">
+            <button type="button" class="kz-doc-tab active" data-doc-target="salaried">Salaried</button>
+            <button type="button" class="kz-doc-tab" data-doc-target="self">Self-Employed</button>
+          </div>
+          <div class="kz-list-box kz-doc-pane" data-doc-pane="salaried">
+            <ul class="kz-clean-list">
+              <li>PAN, Aadhaar, Address Proof &amp; passport photographs</li>
+              <li>Last 3 months salary slips &amp; 2 years Form 16</li>
+              <li>Last 6 months bank account statements</li>
+              <li>Allotment letter, builder agreement &amp; chain property documents</li>
+            </ul>
+          </div>
+          <div class="kz-list-box kz-doc-pane kz-hidden" data-doc-pane="self">
+            <ul class="kz-clean-list">
+              <li>KYC of applicants &amp; co-applicants + business registration proof</li>
+              <li>Last 3 years ITR with audited P&amp;L and Balance Sheet</li>
+              <li>Last 12 months business &amp; personal bank statements</li>
+              <li>Sale deed, approved building plan &amp; property tax receipts</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="kzFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/urban-widgets.js"></script>
+  <script src="assets/js/lead-page.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      window.KredzaLead.initLeadForm({ type: 'lead', productName: 'Home Loan' });
+      window.KredzaWidgets.initBankTable({ rootId: 'kzDetailBankTable', productType: 'home', ctaHref: '#kzLeadForm', ctaLabel: 'Enquire Now' });
+      window.KredzaWidgets.initAmortizationCalc({ rootId: 'kzDetailEmi', minAmt: 500000, maxAmt: 50000000, stepAmt: 100000, defaultAmt: 4000000, minRate: 7.5, maxRate: 13, defaultRate: 8.5, maxYears: 30, defaultYears: 20, ctaHref: '#kzLeadForm', ctaLabel: 'Get Sanction Quote' });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Successful — Thank You | Kredza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+  <link rel="stylesheet" href="assets/css/theme-paymit.css" />
+  <link rel="stylesheet" href="assets/css/theme-kredza.css" />
+  <link rel="stylesheet" href="assets/css/theme-clean.css" />
+  <link rel="stylesheet" href="assets/css/flow.css" />
+</head>
+<body class="kz-flow-page">
+  <div id="flowHeaderMount"></div>
+  <main class="kz-flow-main" id="flowMain">
+    <div class="kz-flow-split is-centered">
+      <section class="kz-stage-card kz-center">
+        <div class="kz-result-icon is-success">✓</div>
+        <span class="kz-pill kz-pill-green">Payment Successful</span>
+        <h1 id="tyTitle" style="margin:12px 0 8px;font-size:28px;color:#111318">Thank You!</h1>
+        <p id="tySub" style="margin:0 0 22px;color:#6B7280;font-size:14.5px">Your payment is confirmed and your dedicated Loan Agent is assigned.</p>
+
+        <div class="kz-receipt-box" id="tyReceipt"></div>
+
+        <div class="kz-wa-cta-box">
+          <div class="kz-wa-title">Get Instant Loan Updates &amp; Rate Drop Alerts</div>
+          <p>Join our official Kredza WhatsApp Channel for priority tips, bank updates, and approval support.</p>
+          <a href="#" id="waChannelBtn" target="_blank" rel="noopener" class="kz-btn kz-btn-whatsapp kz-btn-lg kz-btn-block">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.67-1.42 1.28-1.95 1.36-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.69-.17 1.36z"/></svg>
+            Join Our WhatsApp Channel
+          </a>
+        </div>
+
+        <div class="kz-result-actions">
+          <button type="button" class="kz-btn kz-btn-outline" onclick="window.print()">Print Receipt</button>
+          <a href="index.html" class="kz-btn kz-btn-dark">Back to Home</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="flowFooterMount"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/flow-pages.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => window.KredzaPages.initSuccessPage());</script>
+</body>
+</html>
